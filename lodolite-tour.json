@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "levels": [
     "simple",
     "normal",
@@ -1067,7 +1067,7 @@
         "title": "The Chip",
         "position": "3 of 4",
         "duration": 6000,
-        "text": "What kind of world could we build from millions of simple rules running side by side?"
+        "text": "What kind of world could we build from millions of tiny machines, each following a few simple rules?"
       },
       {
         "figure": "buddha",
