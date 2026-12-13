@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "levels": [
     "simple",
     "normal",
@@ -240,11 +240,10 @@
         "crystal",
         "agent"
       ],
-      "actions": [],
-      "links": [
+      "actions": [
         {
           "label": "Explore Compiled Domain Expertise",
-          "url": "https://cde.seekdepth.org/"
+          "action": "open-cde"
         }
       ],
       "next": "agent"
@@ -328,12 +327,10 @@
         {
           "label": "Where This Leads",
           "action": "closing"
-        }
-      ],
-      "links": [
+        },
         {
           "label": "Explore Compiled Domain Expertise",
-          "url": "https://cde.seekdepth.org/"
+          "action": "open-cde"
         }
       ],
       "next": "closing"
@@ -414,7 +411,7 @@
         },
         {
           "label": "Explore CDE",
-          "url": "https://cde.seekdepth.org/"
+          "action": "open-cde"
         },
         {
           "label": "Back to the four figures",
@@ -771,11 +768,10 @@
         "chip-machines",
         "chip-entropy"
       ],
-      "actions": [],
-      "links": [
+      "actions": [
         {
           "label": "Explore Compiled Domain Expertise",
-          "url": "https://cde.seekdepth.org/"
+          "action": "open-cde"
         }
       ]
     },
