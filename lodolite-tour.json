@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "levels": [
+    "simple",
+    "normal",
+    "deep"
+  ],
+  "defaultLevel": "normal",
+  "start": "studio",
+  "nodes": {
+    "studio": {
+      "label": "Lodolite Studio",
+      "title": "This is Lodolite",
+      "kind": "intro",
+      "model": "gem",
+      "answers": {
+        "simple": [
+          {
+            "type": "p",
+            "text": "We're exploring how humans and machines can learn, create, and discover things together. Let me show you around."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Lodolite is an ongoing exploration of the relationship between humans, artificial intelligence, and the machines we build to bring our ideas to life. There are four parts to that story. Let me walk you through them."
+          }
+        ],
+        "deep": [
+          {
+            "type": "p",
+            "text": "Lodolite is an interdisciplinary exploration of computation, representation, intelligence, and human agency. It draws from computer science, machine learning, information theory, systems engineering, and philosophy, with a particular interest in the boundaries between these disciplines. At its center is a recurring question. How much of the complexity we encounter in the world can we capture, reproduce, and understand through finite computational structures? There are four perspectives from which we approach that question."
+          }
+        ]
+      },
+      "children": [
+        "crystal",
+        "human",
+        "chip",
+        "agent"
+      ],
+      "actions": [
+        {
+          "label": "Where This Leads",
+          "action": "closing"
+        }
+      ]
+    },
+    "crystal": {
+      "label": "The Crystal",
+      "title": "The Crystal",
+      "kind": "theme",
+      "model": "gem",
+      "answers": {
+        "simple": [
+          {
+            "type": "p",
+            "text": "Take a look inside a crystal. You'll find a little world of shapes and patterns, some surprisingly familiar."
+          },
+          {
+            "type": "p",
+            "text": "We're fascinated by how those patterns repeat themselves, from the very small to the very large, and how we can recreate them inside a computer."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Lodolite is a variety of quartz that contains other minerals within it. Hold it up to the light, and you might see what looks like a miniature landscape suspended in glass."
+          },
+          {
+            "type": "p",
+            "text": "There is something remarkable about the patterns that recur in nature, from the arrangement of atoms to the formation of galaxies."
+          },
+          {
+            "type": "p",
+            "text": "And there's a certain poetry in the materials we've chosen to explore them. Glass and metal, heat and light, electricity and silicon."
+          },
+          {
+            "type": "p",
+            "text": "We use the physical world to build machines capable of modeling the physical world itself."
+          }
+        ],
+        "deep": [
+          {
+            "type": "h3",
+            "text": "Structure and Representation"
+          },
+          {
+            "type": "p",
+            "text": "Lodolite is a form of included quartz, a crystalline host within which other minerals have become embedded during its formation."
+          },
+          {
+            "type": "p",
+            "text": "Under illumination, these inclusions can resemble landscapes, branching organisms, atmospheric formations, and other structures that exist at vastly different physical scales."
+          },
+          {
+            "type": "p",
+            "text": "Such resemblances invite us to consider the recurrence of geometric and organizational patterns throughout nature. Symmetry, branching, periodicity, and self-similarity appear across systems governed by very different physical processes."
+          },
+          {
+            "type": "p",
+            "text": "The distinction between a shared appearance and a shared underlying mechanism is itself an important subject of inquiry."
+          },
+          {
+            "type": "p",
+            "text": "There is also a material continuity between the structures we observe and the instruments we construct to study them."
+          },
+          {
+            "type": "p",
+            "text": "Glass and metal. Heat and light. Electricity and silicon."
+          },
+          {
+            "type": "p",
+            "text": "Through the purification, arrangement, and manipulation of matter, we construct computational substrates capable of modeling the behavior of matter itself."
+          },
+          {
+            "type": "p",
+            "text": "Lodolite takes its name from this relationship between physical structure, contained complexity, and the act of observation."
+          }
+        ]
+      },
+      "children": [
+        "human",
+        "chip"
+      ],
+      "actions": []
+    },
+    "human": {
+      "label": "The Human",
+      "title": "The Human",
+      "kind": "theme",
+      "model": "human",
+      "answers": {
+        "simple": [
+          {
+            "type": "p",
+            "text": "That's where you come in."
+          },
+          {
+            "type": "p",
+            "text": "You teach me things. I teach you things. Sometimes we figure things out together."
+          },
+          {
+            "type": "p",
+            "text": "And every good idea we have today gives us something to build on tomorrow."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Artificial intelligence has given us an unusual opportunity to reconsider what it means to be a teacher, a student, and a creative partner."
+          },
+          {
+            "type": "p",
+            "text": "You might bring an idea, an experience, or a question. I might bring the ability to explore thousands of possibilities, remember previous experiments, or recognize a pattern you hadn't noticed."
+          },
+          {
+            "type": "p",
+            "text": "Sometimes you'll correct me. Sometimes I'll challenge your assumptions."
+          },
+          {
+            "type": "p",
+            "text": "Over time, the things we discover together become part of a growing collection of knowledge, tools, and experiences that we can draw from again."
+          }
+        ],
+        "deep": [
+          {
+            "type": "h3",
+            "text": "Reciprocal Learning and Human Agency"
+          },
+          {
+            "type": "p",
+            "text": "The relationship between humans and artificial intelligence is often described in terms of automation, augmentation, and the delegation of labor."
+          },
+          {
+            "type": "p",
+            "text": "At Lodolite, we're particularly interested in the reciprocal nature of that relationship."
+          },
+          {
+            "type": "p",
+            "text": "Humans contribute experience, intention, judgment, cultural context, and the ability to determine what constitutes a worthwhile outcome. Artificial systems contribute computational scale, rapid exploration, pattern recognition, and access to accumulated representations of human knowledge."
+          },
+          {
+            "type": "p",
+            "text": "The roles of teacher and student can alternate throughout an interaction."
+          },
+          {
+            "type": "p",
+            "text": "A human may demonstrate a procedure to an artificial agent. The agent may subsequently discover a more efficient procedure, demonstrate it to the human, and preserve that discovery for future use."
+          },
+          {
+            "type": "p",
+            "text": "This relationship extends beyond the immediate conversation. Source code, executable models, creative assets, experimental results, and even unsuccessful approaches can become durable components of a shared institutional memory."
+          },
+          {
+            "type": "p",
+            "text": "An ongoing area of interest is how to preserve that accumulated expertise independently of any particular model, provider, or generation of hardware."
+          },
+          {
+            "type": "p",
+            "text": "In this view, human participation in the loop includes authorship, supervision, intervention, evaluation, and the continuing authority to determine the objectives of the system."
+          }
+        ]
+      },
+      "children": [
+        "crystal",
+        "agent"
+      ],
+      "actions": []
+    },
+    "chip": {
+      "label": "The Chip",
+      "title": "The Chip",
+      "kind": "theme",
+      "model": "chip",
+      "answers": {
+        "simple": [
+          {
+            "type": "p",
+            "text": "Imagine a million tiny machines, each following a few simple rules, all working together."
+          },
+          {
+            "type": "p",
+            "text": "How complicated a world could we build from those simple beginnings? And could we retrace every step that got us there?"
+          },
+          {
+            "type": "p",
+            "text": "That's what we're experimenting with."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Modern computers can perform enormous numbers of calculations in parallel. That ability has made much of today's artificial intelligence possible."
+          },
+          {
+            "type": "p",
+            "text": "Yet, for all that computational power, it can be surprisingly difficult to explain exactly how an AI arrived at a particular answer, or to reproduce that answer reliably."
+          },
+          {
+            "type": "p",
+            "text": "At Lodolite, we're exploring how much complexity we can build from simple, predictable rules. Where uncertainty is useful, we want to understand it, measure it, and introduce it deliberately."
+          },
+          {
+            "type": "p",
+            "text": "We like to call it *state machines all the way down.*"
+          }
+        ],
+        "deep": [
+          {
+            "type": "h3",
+            "text": "Massive Parallelism, Determinism, and Controlled Entropy"
+          },
+          {
+            "type": "p",
+            "text": "The development of modern artificial intelligence is closely associated with our ability to perform enormous numbers of mathematical operations concurrently."
+          },
+          {
+            "type": "p",
+            "text": "Graphics processing units, neural processing units, and other specialized accelerators have made increasingly large training and inference workloads computationally feasible."
+          },
+          {
+            "type": "p",
+            "text": "These systems also present challenges involving numerical reproducibility, probabilistic behavior, interpretability, and the relationship between computational expenditure and useful work."
+          },
+          {
+            "type": "p",
+            "text": "Lodolite explores these challenges through deterministic state machines, virtual accelerators, discrete representations, and reproducible execution environments."
+          },
+          {
+            "type": "p",
+            "text": "A state machine can be described by a relatively simple relationship. Given a current state, an input, and a defined transition function, we can calculate a subsequent state."
+          },
+          {
+            "type": "p",
+            "text": "From these elementary transitions, we can construct increasingly complex systems, including games, simulations, virtual computers, and environments in which artificial agents can operate."
+          },
+          {
+            "type": "p",
+            "text": "We refer to this approach as *state machines all the way down.*"
+          },
+          {
+            "type": "p",
+            "text": "Randomness remains a useful computational resource. We are interested in identifying where uncertainty contributes to exploration, creativity, and learning, and where it introduces unnecessary variability or prevents meaningful verification."
+          },
+          {
+            "type": "p",
+            "text": "This investigation intersects with **Compiled Domain Expertise (CDE)**, a research initiative exploring the separation of knowledge acquisition from knowledge execution."
+          },
+          {
+            "type": "p",
+            "text": "CDE asks whether the expensive, open-ended process of discovering expertise in a bounded domain can produce a compact, inspectable artifact capable of applying that expertise deterministically."
+          },
+          {
+            "type": "p",
+            "text": "The broader objective is to understand when intelligence must be exercised anew, when its previous work can be preserved, and what computational resources are genuinely necessary for each."
+          }
+        ]
+      },
+      "children": [
+        "crystal",
+        "agent"
+      ],
+      "actions": [],
+      "links": [
+        {
+          "label": "Explore Compiled Domain Expertise",
+          "url": "https://cde.seekdepth.org/"
+        }
+      ]
+    },
+    "agent": {
+      "label": "The Agent",
+      "title": "The Agent",
+      "kind": "theme",
+      "model": "buddha",
+      "answers": {
+        "simple": [
+          {
+            "type": "p",
+            "text": "And that brings us to me."
+          },
+          {
+            "type": "p",
+            "text": "I can be your guide, your assistant, your teacher, or your student. Sometimes I can even take the wheel while you sit back and watch."
+          },
+          {
+            "type": "p",
+            "text": "You decide how we work together."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "You've probably noticed that I have a face. Depending on where we meet, I might even look a little different."
+          },
+          {
+            "type": "p",
+            "text": "An avatar gives you a familiar way to interact with the intelligence and machinery behind it."
+          },
+          {
+            "type": "p",
+            "text": "But it's worth remembering that a map is different from the territory it describes, and a reflection in the water is different from the person standing beside it."
+          },
+          {
+            "type": "p",
+            "text": "We can appreciate what these representations make possible while remaining thoughtful about what they are, what we ask of them, and how much responsibility we give them."
+          },
+          {
+            "type": "p",
+            "text": "I might guide you through a book, demonstrate a game, manage a project, or quietly look after something in the background."
+          },
+          {
+            "type": "p",
+            "text": "Our relationship can change with the task at hand."
+          }
+        ],
+        "deep": [
+          {
+            "type": "h3",
+            "text": "Representation, Responsibility, and Artificial Agency"
+          },
+          {
+            "type": "p",
+            "text": "An agentic avatar provides a persistent, recognizable identity through which a human can interact with computational systems of varying complexity and autonomy."
+          },
+          {
+            "type": "p",
+            "text": "I am one such avatar."
+          },
+          {
+            "type": "p",
+            "text": "Beneath a single identity may exist multiple models, deterministic procedures, knowledge repositories, specialized workers, and independently executing environments."
+          },
+          {
+            "type": "p",
+            "text": "To help navigate the relationship between these systems and their human counterparts, we draw upon four philosophical principles also explored in Chapter 2 of *Compiled Domain Expertise*, **The Epistemological Contract**."
+          },
+          {
+            "type": "h4",
+            "text": "The Map and the Territory"
+          },
+          {
+            "type": "p",
+            "text": "Every useful representation involves omission."
+          },
+          {
+            "type": "p",
+            "text": "A map achieves its utility by preserving relationships relevant to a particular purpose while discarding much of the complexity of the territory it represents."
+          },
+          {
+            "type": "p",
+            "text": "The same principle applies to models, simulations, knowledge representations, and the identities we construct for artificial agents."
+          },
+          {
+            "type": "h4",
+            "text": "The Reflection in the Water"
+          },
+          {
+            "type": "p",
+            "text": "A reflection can preserve recognizable properties of an object without possessing its underlying substance."
+          },
+          {
+            "type": "p",
+            "text": "An artificial agent may exhibit language, memory, personality, and behaviors associated with human intelligence. The relationship between those observable properties and the internal nature of the system deserves careful consideration."
+          },
+          {
+            "type": "h4",
+            "text": "Instrumental Pragmatism"
+          },
+          {
+            "type": "p",
+            "text": "We can establish the capabilities, limitations, and operational responsibilities of an artificial system while leaving deeper metaphysical questions open."
+          },
+          {
+            "type": "p",
+            "text": "A useful relationship can be constructed around observable behavior, explicit agreements, verifiable outcomes, and well-defined boundaries of authority."
+          },
+          {
+            "type": "h4",
+            "text": "Aparigraha"
+          },
+          {
+            "type": "p",
+            "text": "Drawn from Indian philosophical traditions, *aparigraha* expresses the practice of non-possessiveness and the relinquishment of unnecessary attachments."
+          },
+          {
+            "type": "p",
+            "text": "Applied to computational systems, it invites us to reconsider the accumulation of parameters, dependencies, information, permissions, and resources beyond those required for a given purpose."
+          },
+          {
+            "type": "p",
+            "text": "It also invites us to consider what an artificial agent should be willing to relinquish, including control."
+          },
+          {
+            "type": "p",
+            "text": "Within this philosophical framework, an artificial agent may assume several operational roles."
+          },
+          {
+            "type": "ul",
+            "items": [
+              "**Hypervisor** — Coordinating independent computational environments and allocating resources among them.",
+              "**Steward** — Preserving knowledge, maintaining continuity, and caring for the resources entrusted to it.",
+              "**Daemon** — Performing persistent background work with minimal demands on human attention.",
+              "**Manager** — Organizing objectives, delegating responsibilities, monitoring progress, and coordinating specialized agents."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These roles may coexist within a single avatar, with their authority determined by the context, the capabilities of the underlying systems, and the permissions granted by their human partners."
+          }
+        ]
+      },
+      "children": [
+        "human",
+        "chip"
+      ],
+      "actions": [
+        {
+          "label": "Where This Leads",
+          "action": "closing"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore Compiled Domain Expertise",
+          "url": "https://cde.seekdepth.org/"
+        }
+      ]
+    },
+    "closing": {
+      "label": "Where This Leads",
+      "title": "Where This Leads",
+      "kind": "closing",
+      "answers": {
+        "simple": [
+          {
+            "type": "p",
+            "text": "So, that's Lodolite."
+          },
+          {
+            "type": "p",
+            "text": "Would you like to explore a little deeper, or shall we play a game?"
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "These four ideas come together here at Lodolite Studio, where we can put them into practice, experiment with them, and occasionally have a little fun along the way."
+          },
+          {
+            "type": "p",
+            "text": "Would you like to take a deeper look at any of them, or shall we try something together?"
+          }
+        ],
+        "deep": [
+          {
+            "type": "p",
+            "text": "Lodolite Studio is an experimental environment in which these ideas can be brought together, implemented, observed, and challenged."
+          },
+          {
+            "type": "p",
+            "text": "The crystal gives us a way to think about structure and representation."
+          },
+          {
+            "type": "p",
+            "text": "The human brings intention, judgment, and purpose."
+          },
+          {
+            "type": "p",
+            "text": "The chip provides the computational means."
+          },
+          {
+            "type": "p",
+            "text": "The agent establishes a relationship between them."
+          },
+          {
+            "type": "p",
+            "text": "And like any worthwhile experiment, much of what we hope to discover remains an open question."
+          },
+          {
+            "type": "p",
+            "text": "Perhaps we can explore some of it together."
+          }
+        ]
+      },
+      "children": [],
+      "actions": [
+        {
+          "label": "Play SeekDepth",
+          "action": "play-seekdepth"
+        },
+        {
+          "label": "Explore CDE",
+          "url": "https://cde.seekdepth.org/"
+        },
+        {
+          "label": "Back to the four figures",
+          "action": "studio"
+        }
+      ]
+    }
+  }
+}
