@@ -198,7 +198,6 @@
 
   if (!preview) {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return finish(true);
-    boot.addEventListener('click', () => finish(), { once: true });
     const movie = new Image(128, 128);
     movie.alt = '';
     movie.src = asset + '.webp?v=128';
