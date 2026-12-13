@@ -23,12 +23,131 @@
   poster.src = asset + '-gem.png';
   boot.append(poster);
 
+  let spinStarted = false;
+  let spinFramesPromise = null;
+
+  function loadSpinFrames() {
+    if (spinFramesPromise) return spinFramesPromise;
+    const models = ['gem', 'human', 'npu', 'buddha'];
+    const poses = 50;
+    spinFramesPromise = Promise.all(models.map(model =>
+      Promise.all(Array.from({length: poses}, async (_, i) => {
+        const image = new Image();
+        image.src = 'frames/' + model + '/' + String(i).padStart(2, '0') + '.png';
+        await image.decode();
+        return image;
+      }))
+    ));
+    return spinFramesPromise;
+  }
+
+  async function enableSpin() {
+    if (spinStarted || preview) return;
+    spinStarted = true;
+    const labels = ['Gem', 'Human', 'Chip', 'Buddha'];
+    const frontPose = [4, 4, 49, 4];
+    const boxes = [[57,29,206,266], [30,22,260,286], [11,44,298,233], [29,24,262,271]];
+    const poses = 50;
+    const count = 100;
+    const stride = 2 * fps;
+    const overlap = count - stride;
+    const cycle = stride * labels.length;
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 128;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    let frames;
+    try {
+      frames = await loadSpinFrames();
+    } catch (error) {
+      console.warn('Skipping interactive spin', error);
+      return;
+    }
+    if (!boot.isConnected) return;
+    boot.replaceChildren(canvas);
+    boot.classList.add('spin-ready');
+    boot.style.cursor = 'pointer';
+    boot.setAttribute('role', 'button');
+    boot.setAttribute('tabindex', '0');
+    ctx.globalCompositeOperation = 'lighter';
+    let tick = 0;
+    let target = 0;
+    let lastTime;
+    let pending = null;
+    let current = 0;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const draw = (now) => {
+      pending = null;
+      if (!canvas.isConnected) return;
+      if (lastTime !== undefined) {
+        tick = Math.min(target, tick + (now - lastTime) * fps / 1000);
+      }
+      lastTime = now;
+      const t = (tick + count / 2) % cycle;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      frames.forEach((sequence, model) => {
+        const offset = t - model * stride;
+        const age = offset < 0 ? offset + cycle : offset;
+        if (age < 0 || age >= count) return;
+        const fadeIn = age / overlap;
+        const fadeOut = (count - age) / overlap;
+        ctx.globalAlpha = Math.min(1, fadeIn, fadeOut);
+
+        const u = Math.abs(2 * age / count - 1);
+        const turn = 0.08 * u + 0.92 * u ** 3 * (10 - 15 * u + 6 * u * u);
+        const delta = Math.round(poses * turn / 2);
+        const frame = (frontPose[model] + (age < count / 2 ? -delta : delta) + poses) % poses;
+        const rise = 1 - u;
+        const scale = 0.5 + 0.5 * rise * rise * (3 - 2 * rise);
+        const [x, y, w, h] = boxes[model];
+        const ratio = canvas.width * scale / Math.max(w, h);
+        ctx.drawImage(sequence[frame], x, y, w, h,
+          (canvas.width - w * ratio) / 2, (canvas.height - h * ratio) / 2, w * ratio, h * ratio);
+      });
+      if (tick < target) pending = requestAnimationFrame(draw);
+    };
+
+    const advance = () => {
+      current = (current + 1) % labels.length;
+      target += stride;
+      boot.setAttribute('aria-label', 'Lodolite ' + labels[current]);
+      if (!reduce) {
+        boot.animate(
+          [{ transform: 'scale(1)' }, { transform: 'scale(.9)' }, { transform: 'scale(1)' }],
+          { duration: 180, easing: 'ease-out' }
+        );
+      }
+      if (reduce) {
+        tick = target;
+        lastTime = undefined;
+        draw(performance.now());
+        return;
+      }
+      if (pending == null) {
+        lastTime = undefined;
+        pending = requestAnimationFrame(draw);
+      }
+    };
+
+    boot.setAttribute('aria-label', 'Lodolite Gem. Activate to spin to Human.');
+    boot.addEventListener('click', advance);
+    boot.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        advance();
+      }
+    });
+    draw(performance.now());
+  }
+
   function finish() {
     if (boot.classList.contains('resting')) return;
     boot.replaceChildren(poster);
     boot.classList.add('resting');
     boot.setAttribute('aria-label', 'Lodolite gem');
     signalReady();
+    enableSpin();
   }
 
   function signalReady() {
@@ -62,6 +181,7 @@
     if (boot.classList.contains('resting')) return;
     boot.replaceChildren(movie);
     revealLetters();
+    loadSpinFrames();
     setTimeout(finish, duration);
     return;
   }
