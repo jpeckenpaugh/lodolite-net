@@ -55,15 +55,15 @@
         position: fixed;
         inset: 0;
         margin: auto;
-        width: min(160px, 60vmin);
-        height: auto;
+        width: 128px;
+        height: 128px;
       }
 
-      #boot.resting { background: center / contain no-repeat url("frames/gem/01.png"); }
+      #boot.resting + #wordmark span { animation: none; opacity: 1 !important; }
       #wordmark {
         position: fixed;
         display: flex;
-        top: calc(50% + min(80px, 30vmin) + 12px);
+        top: calc(50% + 64px + 12px);
         left: 50%;
         transform: translateX(-50%);
       }
@@ -87,10 +87,10 @@
       #wordmark span::after {
         opacity: 0.2;
       }
-      #boot.resting + #wordmark span { opacity: 1; }
+
       #controls {
         position: fixed;
-        top: calc(50% + min(80px, 30vmin) + 66px);
+        top: calc(50% + 64px + 66px);
         left: 50%;
         transform: translateX(-50%);
         display: flex;
@@ -115,13 +115,13 @@
         color: #141414;
       }
     </style>
-    <script defer src="boot.js?v=12"></script>
+    <script defer src="boot.js?v=15"></script>
     <script src="https://idx.getops.net/idx.js?v=58" defer></script>
-    <script defer src="index-skin.js?v=2"></script>
+    <script defer src="index-skin.js?v=8"></script>
   </head>
   <body>
     <main id="workspace" aria-label="Lodolite Studio workspace">
-      <canvas id="boot" width="320" height="320" role="img" aria-label="Starting Lodolite Studio"></canvas>
+      <div id="boot" role="img" aria-label="Starting Lodolite Studio"></div>
       <div id="wordmark" role="img" aria-label="Lodolite"></div>
     </main>
   </body>
