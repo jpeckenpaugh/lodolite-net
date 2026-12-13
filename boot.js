@@ -24,34 +24,34 @@
   boot.append(poster);
 
   let spinStarted = false;
-  let spinFramesPromise = null;
+  let spinTimelinePromise = null;
 
-  function loadSpinFrames() {
-    if (spinFramesPromise) return spinFramesPromise;
-    const models = ['gem', 'human', 'npu', 'buddha'];
-    const poses = 50;
-    spinFramesPromise = Promise.all(models.map(model =>
-      Promise.all(Array.from({length: poses}, async (_, i) => {
-        const image = new Image();
-        image.src = 'frames/' + model + '/' + String(i).padStart(2, '0') + '.png';
-        await image.decode();
-        return image;
-      }))
-    ));
-    return spinFramesPromise;
+  function loadSpinTimeline() {
+    if (spinTimelinePromise) return spinTimelinePromise;
+    spinTimelinePromise = (async () => {
+      const response = await fetch(asset + '.webp?v=128');
+      if (!response.ok) throw new Error('boot.webp ' + response.status);
+      const data = await response.arrayBuffer();
+      const decoder = new ImageDecoder({ data, type: 'image/webp' });
+      await decoder.tracks.ready;
+      const track = decoder.tracks.selectedTrack;
+      const frameCount = track && track.frameCount ? track.frameCount : 240;
+      return { decoder, frameCount };
+    })();
+    return spinTimelinePromise;
   }
 
   async function enableSpin() {
-    if (spinStarted || preview) return;
+    if (
+      spinStarted ||
+      preview ||
+      asset !== 'boot' ||
+      typeof ImageDecoder !== 'function'
+    ) {
+      return;
+    }
     spinStarted = true;
     const labels = ['Gem', 'Human', 'Chip', 'Buddha'];
-    const frontPose = [4, 4, 49, 4];
-    const boxes = [[57,29,206,266], [30,22,260,286], [11,44,298,233], [29,24,262,271]];
-    const poses = 50;
-    const count = 100;
-    const stride = 2 * fps;
-    const overlap = count - stride;
-    const cycle = stride * labels.length;
     const canvas = document.createElement('canvas');
     const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
     const backingSize = Math.round(128 * pixelRatio);
@@ -60,56 +60,69 @@
     canvas.style.height = '128px';
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
-    let frames;
+
+    let timeline;
     try {
-      frames = await loadSpinFrames();
+      timeline = await loadSpinTimeline();
     } catch (error) {
       console.warn('Skipping interactive spin', error);
       return;
     }
-    if (!boot.isConnected) return;
-    boot.replaceChildren(canvas);
-    boot.classList.add('spin-ready');
-    boot.style.cursor = 'pointer';
-    boot.setAttribute('role', 'button');
-    boot.setAttribute('tabindex', '0');
-    ctx.globalCompositeOperation = 'lighter';
+    const { decoder, frameCount } = timeline;
+    const stride = Math.round(frameCount / labels.length);
+    const cache = new Map();
+    const cacheLimit = 48;
+
+    const frameAt = async (frameIndex) => {
+      const index = ((Math.round(frameIndex) % frameCount) + frameCount) % frameCount;
+      const cached = cache.get(index);
+      if (cached) return cached;
+      const { image } = await decoder.decode({ frameIndex: index });
+      const bitmap = await createImageBitmap(image);
+      image.close();
+      cache.set(index, bitmap);
+      while (cache.size > cacheLimit) {
+        const oldest = cache.keys().next().value;
+        const stale = cache.get(oldest);
+        cache.delete(oldest);
+        if (stale && stale.close) stale.close();
+      }
+      return bitmap;
+    };
+
+    const paint = async (atTick) => {
+      const bitmap = await frameAt(atTick);
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    };
+
     let tick = 0;
     let target = 0;
     let lastTime;
-    let pending = null;
     let current = 0;
+    let playing = false;
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    const draw = (now) => {
-      pending = null;
-      if (!canvas.isConnected) return;
+    const play = async (now) => {
+      if (!canvas.isConnected) {
+        playing = false;
+        return;
+      }
       if (lastTime !== undefined) {
         tick = Math.min(target, tick + (now - lastTime) * fps / 1000);
       }
       lastTime = now;
-      const t = (tick + count / 2) % cycle;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      frames.forEach((sequence, model) => {
-        const offset = t - model * stride;
-        const age = offset < 0 ? offset + cycle : offset;
-        if (age < 0 || age >= count) return;
-        const fadeIn = age / overlap;
-        const fadeOut = (count - age) / overlap;
-        ctx.globalAlpha = Math.min(1, fadeIn, fadeOut);
-
-        const u = Math.abs(2 * age / count - 1);
-        const turn = 0.08 * u + 0.92 * u ** 3 * (10 - 15 * u + 6 * u * u);
-        const delta = Math.round(poses * turn / 2);
-        const frame = (frontPose[model] + (age < count / 2 ? -delta : delta) + poses) % poses;
-        const rise = 1 - u;
-        const scale = 0.5 + 0.5 * rise * rise * (3 - 2 * rise);
-        const [x, y, w, h] = boxes[model];
-        const ratio = canvas.width * scale / Math.max(w, h);
-        ctx.drawImage(sequence[frame], x, y, w, h,
-          (canvas.width - w * ratio) / 2, (canvas.height - h * ratio) / 2, w * ratio, h * ratio);
-      });
-      if (tick < target) pending = requestAnimationFrame(draw);
+      try {
+        await paint(tick);
+      } catch (error) {
+        playing = false;
+        return;
+      }
+      if (tick < target) {
+        requestAnimationFrame(play);
+        return;
+      }
+      playing = false;
     };
 
     const advance = () => {
@@ -124,16 +137,28 @@
       }
       if (reduce) {
         tick = target;
-        lastTime = undefined;
-        draw(performance.now());
+        playing = false;
+        paint(tick).catch(() => {});
         return;
       }
-      if (pending == null) {
+      if (!playing) {
+        playing = true;
         lastTime = undefined;
-        pending = requestAnimationFrame(draw);
+        requestAnimationFrame(play);
       }
     };
 
+    try {
+      await paint(0);
+    } catch (error) {
+      console.warn('Skipping interactive spin', error);
+      return;
+    }
+    boot.replaceChildren(canvas);
+    boot.classList.add('spin-ready');
+    boot.style.cursor = 'pointer';
+    boot.setAttribute('role', 'button');
+    boot.setAttribute('tabindex', '0');
     boot.setAttribute('aria-label', 'Lodolite Gem. Activate to spin to Human.');
     boot.addEventListener('click', advance);
     boot.addEventListener('keydown', (event) => {
@@ -142,7 +167,6 @@
         advance();
       }
     });
-    draw(performance.now());
   }
 
   function finish(interactive = false) {
@@ -186,7 +210,9 @@
     if (boot.classList.contains('resting')) return;
     boot.replaceChildren(movie);
     revealLetters();
-    loadSpinFrames();
+    if (asset === 'boot' && typeof ImageDecoder === 'function') {
+      loadSpinTimeline().catch(() => {});
+    }
     setTimeout(() => finish(true), duration);
     return;
   }
