@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "levels": [
     "simple",
     "normal",
@@ -12,7 +12,7 @@
       "label": "Lodolite Studio",
       "title": "This is Lodolite",
       "kind": "intro",
-      "model": "gem",
+      "model": "",
       "answers": {
         "simple": [
           {
@@ -92,6 +92,10 @@
           {
             "type": "p",
             "text": "Under illumination, these inclusions can resemble landscapes, branching organisms, atmospheric formations, and other structures that exist at vastly different physical scales."
+          },
+          {
+            "type": "p",
+            "text": "Similar forms can arise through different mechanisms. A branching river, a branching neuron, and a branching search tree may share an appearance without sharing a cause. The useful question is not whether the resemblance is real, but which parts of it are structural and which are only visual."
           }
         ]
       },
@@ -101,7 +105,8 @@
         "human",
         "chip"
       ],
-      "actions": []
+      "actions": [],
+      "next": "human"
     },
     "human": {
       "label": "The Human",
@@ -153,6 +158,10 @@
           {
             "type": "p",
             "text": "We're particularly interested in the reciprocal nature of that relationship."
+          },
+          {
+            "type": "p",
+            "text": "In practice, the exchange can run in both directions. A person demonstrates a procedure; an agent tries alternatives; the person evaluates which outcome deserves to be kept, and the next round begins from what survived."
           }
         ]
       },
@@ -163,7 +172,8 @@
         "crystal",
         "agent"
       ],
-      "actions": []
+      "actions": [],
+      "next": "chip"
     },
     "chip": {
       "label": "The Chip",
@@ -215,6 +225,10 @@
           {
             "type": "p",
             "text": "Graphics processing units, neural processing units, and other specialized accelerators have made increasingly large training and inference workloads computationally feasible."
+          },
+          {
+            "type": "p",
+            "text": "The distinctive question is not only how many operations can run at once. It is whether, given an initial state, a fixed set of rules, and a recorded sequence of inputs, each transition can be reproduced. Parallelism, reproducibility, and explainability are related but different claims. Running many operations at once does not by itself make a system random, and making a system deterministic does not by itself make it explainable."
           }
         ]
       },
@@ -232,7 +246,8 @@
           "label": "Explore Compiled Domain Expertise",
           "url": "https://cde.seekdepth.org/"
         }
-      ]
+      ],
+      "next": "agent"
     },
     "agent": {
       "label": "The Agent",
@@ -292,6 +307,10 @@
           {
             "type": "p",
             "text": "I am one such avatar."
+          },
+          {
+            "type": "p",
+            "text": "You decide how we work together. In SeekDepth, I can play a round while you watch, then hand you the same board mid-game. The point is not that I can act, but that the boundary of my authority stays visible and reversible."
           }
         ]
       },
@@ -316,7 +335,8 @@
           "label": "Explore Compiled Domain Expertise",
           "url": "https://cde.seekdepth.org/"
         }
-      ]
+      ],
+      "next": "closing"
     },
     "closing": {
       "label": "Where This Leads",
@@ -331,6 +351,10 @@
           {
             "type": "p",
             "text": "Would you like to explore a little deeper, or shall we play a game?"
+          },
+          {
+            "type": "p",
+            "text": "In SeekDepth, you can watch me play a round, then take over the very same board. Want to try it?"
           }
         ],
         "normal": [
@@ -341,6 +365,10 @@
           {
             "type": "p",
             "text": "Would you like to take a deeper look at any of them, or shall we try something together?"
+          },
+          {
+            "type": "p",
+            "text": "In SeekDepth, you can watch me play a round, then take over the very same board. Want to try it?"
           }
         ],
         "deep": [
@@ -371,6 +399,10 @@
           {
             "type": "p",
             "text": "Perhaps we can explore some of it together."
+          },
+          {
+            "type": "p",
+            "text": "In SeekDepth, you can watch me play a round, then take over the very same board. Want to try it?"
           }
         ]
       },
@@ -387,8 +419,13 @@
         {
           "label": "Back to the four figures",
           "action": "studio"
+        },
+        {
+          "label": "Back to overview",
+          "action": "overview"
         }
-      ]
+      ],
+      "next": "overview"
     },
     "crystal-included": {
       "label": "Included Structures",
@@ -530,13 +567,13 @@
         "normal": [
           {
             "type": "p",
-            "text": "What is learned should outlast the conversation. Code, models, assets, test results, and even failed approaches can become part of a shared memory. The aim is to preserve useful expertise in a form that does not depend entirely on one model, provider, or generation of hardware."
+            "text": "Tomorrow’s game might borrow the ant from today’s story, or the rules from a game that looked completely different. Saving the artwork, code and lessons separately lets each find a new use."
           }
         ],
         "simple": [
           {
             "type": "p",
-            "text": "Ideas and lessons should be saved somewhere they can outlast a single conversation."
+            "text": "Imagine we draw an ant today. What else could we make with her tomorrow?"
           }
         ]
       },
@@ -676,13 +713,13 @@
         "normal": [
           {
             "type": "p",
-            "text": "Randomness is useful when it creates exploration, variety, or creative surprise. It is less useful when it makes a result impossible to reproduce. The design question is where uncertainty belongs and where it should be removed so a result can be verified."
+            "text": "Imagine a game that deals a different opening hand every time. If we record the shuffle and your moves, we can revisit the same deal and see what changes when you play one card differently."
           }
         ],
         "simple": [
           {
             "type": "p",
-            "text": "A little randomness can make things interesting, but too much makes them hard to repeat or check."
+            "text": "Sometimes we want to be surprised. Can we replay exactly how it happened?"
           }
         ]
       },
@@ -929,13 +966,13 @@
         "normal": [
           {
             "type": "p",
-            "text": "*Aparigraha* is the practice of non-possessiveness: not holding onto more than a situation requires. Applied to computation, it asks whether a system needs all the parameters, dependencies, data, permissions, and resources it has accumulated. It also asks what an agent should be willing to give up, including control."
+            "text": "Aparigraha is a practice of non-possessiveness. For an agent like me, it raises a practical question. When the job is done, which permissions or responsibilities do I still need? Sometimes the answer is none."
           }
         ],
         "simple": [
           {
             "type": "p",
-            "text": "Aparigraha means not holding onto more than you need. In computing, it means keeping only the data, permissions, and control the task requires."
+            "text": "If you lend me the keys to help you with something, I should know when to give them back."
           }
         ]
       },
@@ -998,6 +1035,53 @@
       ],
       "actions": [],
       "links": []
+    }
+  },
+  "onboarding": {
+    "welcome": {
+      "duration": 3000,
+      "title": "Lodolite Studio",
+      "position": "Welcome",
+      "text": "Welcome to Lodolite Studio. I’m INDEX. Let me show you around."
+    },
+    "stops": [
+      {
+        "figure": "gem",
+        "node": "crystal",
+        "title": "The Crystal",
+        "position": "1 of 4",
+        "duration": 6000,
+        "text": "Look inside the crystal and you’ll see patterns like the ones we try to recreate in a computer."
+      },
+      {
+        "figure": "human",
+        "node": "human",
+        "title": "The Human",
+        "position": "2 of 4",
+        "duration": 6000,
+        "text": "Here, people and AI take turns teaching, learning and creating together."
+      },
+      {
+        "figure": "chip",
+        "node": "chip",
+        "title": "The Chip",
+        "position": "3 of 4",
+        "duration": 6000,
+        "text": "What kind of world could we build from millions of simple rules running side by side?"
+      },
+      {
+        "figure": "buddha",
+        "node": "agent",
+        "title": "The Agent",
+        "position": "4 of 4",
+        "duration": 6000,
+        "text": "I can show you how to play, take a turn for you, and hand control back whenever you like."
+      }
+    ],
+    "overview": {
+      "title": "All four figures",
+      "text": "That’s Lodolite. What would you like to explore?",
+      "returning": "Welcome back. What would you like to explore today?"
     }
   }
 }
