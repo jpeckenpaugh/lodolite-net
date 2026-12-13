@@ -53,7 +53,11 @@
     const overlap = count - stride;
     const cycle = stride * labels.length;
     const canvas = document.createElement('canvas');
-    canvas.width = canvas.height = 128;
+    const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+    const backingSize = Math.round(128 * pixelRatio);
+    canvas.width = canvas.height = backingSize;
+    canvas.style.width = '128px';
+    canvas.style.height = '128px';
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     let frames;
@@ -141,13 +145,14 @@
     draw(performance.now());
   }
 
-  function finish() {
-    if (boot.classList.contains('resting')) return;
-    boot.replaceChildren(poster);
-    boot.classList.add('resting');
-    boot.setAttribute('aria-label', 'Lodolite gem');
-    signalReady();
-    enableSpin();
+  function finish(interactive = false) {
+    if (!boot.classList.contains('resting')) {
+      boot.replaceChildren(poster);
+      boot.classList.add('resting');
+      boot.setAttribute('aria-label', 'Lodolite gem');
+      signalReady();
+    }
+    if (interactive) enableSpin();
   }
 
   function signalReady() {
@@ -168,21 +173,21 @@
   }
 
   if (!preview) {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return finish();
-    boot.addEventListener('click', finish, { once: true });
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return finish(true);
+    boot.addEventListener('click', () => finish(), { once: true });
     const movie = new Image(128, 128);
     movie.alt = '';
     movie.src = asset + '.webp?v=128';
     try {
       await movie.decode();
     } catch {
-      return finish();
+      return finish(true);
     }
     if (boot.classList.contains('resting')) return;
     boot.replaceChildren(movie);
     revealLetters();
     loadSpinFrames();
-    setTimeout(finish, duration);
+    setTimeout(() => finish(true), duration);
     return;
   }
 
