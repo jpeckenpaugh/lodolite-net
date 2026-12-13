@@ -405,6 +405,18 @@
             "type": "p",
             "text": "The distinction between a shared appearance and a shared underlying mechanism is itself an important subject of inquiry."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Certain forms recur across nature: symmetry, branching, periodic patterns, and structures that resemble themselves at different scales. The resemblance can be striking, but it does not prove that the underlying mechanisms are the same. The useful question is which patterns are genuinely shared and which are only similarities of appearance."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "Nature repeats shapes and patterns at many scales, but looking alike does not always mean working the same way."
+          }
         ]
       },
       "children": [
@@ -437,6 +449,18 @@
             "type": "p",
             "text": "Lodolite takes its name from this relationship between physical structure, contained complexity, and the act of observation."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "The physical world we study also supplies the materials we use to study it. Glass, metal, heat, light, electricity, and silicon become the instruments of computation. Lodolite takes its name from that relationship between contained physical structure, observed complexity, and the act of looking closely."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "The same natural materials we study also become the tools we use to compute. Lodolite is named after that connection."
+          }
         ]
       },
       "children": [
@@ -465,6 +489,18 @@
             "type": "p",
             "text": "A human may demonstrate a procedure to an artificial agent. The agent may subsequently discover a more efficient procedure, demonstrate it to the human, and preserve that discovery for future use."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Humans bring experience, intention, judgment, and a sense of what is worth doing. Artificial systems bring scale, rapid exploration, and pattern recognition. The roles can alternate: a person teaches a procedure, the system finds a better one, and the improved version is kept for next time. Teaching and learning are not reserved for one side."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "You can teach me, and I can teach you. Sometimes we learn something together."
+          }
         ]
       },
       "children": [
@@ -490,6 +526,18 @@
             "type": "p",
             "text": "An ongoing area of interest is how to preserve that accumulated expertise independently of any particular model, provider, or generation of hardware."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "What is learned should outlast the conversation. Code, models, assets, test results, and even failed approaches can become part of a shared memory. The aim is to preserve useful expertise in a form that does not depend entirely on one model, provider, or generation of hardware."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "Ideas and lessons should be saved somewhere they can outlast a single conversation."
+          }
         ]
       },
       "children": [
@@ -510,6 +558,18 @@
           {
             "type": "p",
             "text": "In this view, human participation in the loop includes authorship, supervision, intervention, evaluation, and the continuing authority to determine the objectives of the system."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Human participation is not only input. It includes authorship, supervision, intervention, evaluation, and the authority to decide what the system is trying to achieve. The machine can explore and propose; the human retains the final say over purpose and responsibility."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "I can help explore and suggest, but you decide what we are trying to do and what I am allowed to do."
           }
         ]
       },
@@ -544,6 +604,18 @@
             "type": "p",
             "text": "From these elementary transitions, we can construct increasingly complex systems, including games, simulations, virtual computers, and environments in which artificial agents can operate."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "A state machine is a simple idea: given a current state and an input, a defined rule produces the next state. Chain enough of those transitions together and you can build games, simulations, virtual computers, or environments for agents. The appeal is that each step can be inspected and reproduced."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "A state machine follows simple rules: one step leads to the next. Many small steps can add up to a game or a world."
+          }
         ]
       },
       "children": [
@@ -566,6 +638,18 @@
             "type": "p",
             "text": "We refer to this approach as *state machines all the way down.*"
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "The phrase *state machines all the way down* describes a design preference: use explicit states and rules at every level rather than hiding behavior inside an opaque model. It is a way to make complexity easier to trace, test, and reproduce."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "Prefer clear steps and rules at every level, so you can follow what happened and repeat it."
+          }
         ]
       },
       "children": [
@@ -587,6 +671,18 @@
           {
             "type": "p",
             "text": "Randomness remains a useful computational resource. We are interested in identifying where uncertainty contributes to exploration, creativity, and learning, and where it introduces unnecessary variability or prevents meaningful verification."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Randomness is useful when it creates exploration, variety, or creative surprise. It is less useful when it makes a result impossible to reproduce. The design question is where uncertainty belongs and where it should be removed so a result can be verified."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "A little randomness can make things interesting, but too much makes them hard to repeat or check."
           }
         ]
       },
@@ -618,6 +714,18 @@
             "type": "p",
             "text": "The broader objective is to understand when intelligence must be exercised anew, when its previous work can be preserved, and what computational resources are genuinely necessary for each."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Compiled Domain Expertise, or CDE, separates learning a domain from running it. The expensive work of discovering rules is done once and captured in a compact, inspectable artifact; applying those rules afterward can be deterministic and cheap. The question is when expertise must be worked out again and when it can be preserved."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "Learn how to do something once, save the rules, and then use them again without relearning every time."
+          }
         ]
       },
       "children": [
@@ -648,6 +756,18 @@
           {
             "type": "p",
             "text": "To help navigate the relationship between these systems and their human counterparts, we draw upon four philosophical principles also explored in Chapter 2 of *Compiled Domain Expertise*, **The Epistemological Contract**."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "An avatar gives a human one recognizable identity to interact with, even when many systems sit behind it: models, deterministic procedures, knowledge stores, and separate workers. The avatar is an interface, not a complete description of what is underneath. That gap is why the project needs explicit principles for representation and responsibility."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "I have one face, but there are many systems behind it. The face is an interface, not the whole story."
           }
         ]
       },
@@ -681,6 +801,18 @@
             "type": "p",
             "text": "The same principle applies to models, simulations, knowledge representations, and the identities we construct for artificial agents."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "Every representation leaves something out. A map is useful because it preserves the relationships relevant to a purpose while discarding the rest. The same is true of models, simulations, knowledge representations, and the identities we give agents. Usefulness does not mean completeness."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "A map is useful because it leaves things out. Models and representations work the same way."
+          }
         ]
       },
       "children": [
@@ -709,6 +841,18 @@
             "type": "p",
             "text": "An artificial agent may exhibit language, memory, personality, and behaviors associated with human intelligence. The relationship between those observable properties and the internal nature of the system deserves careful consideration."
           }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "An agent can show language, memory, personality, and behavior that resemble human qualities without having the same underlying substance. That resemblance is useful, but it should not be mistaken for proof of what the system is. The reflection can be meaningful without being the thing reflected."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "Something can look and sound like a person without being one. The resemblance is useful, but it is not proof."
+          }
         ]
       },
       "children": [
@@ -736,6 +880,18 @@
           {
             "type": "p",
             "text": "A useful relationship can be constructed around observable behavior, explicit agreements, verifiable outcomes, and well-defined boundaries of authority."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "It is possible to define what a system can do, where it fails, and what it is responsible for without settling deeper metaphysical questions. Useful relationships can be built on observable behavior, clear agreements, verifiable outcomes, and explicit limits on authority."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "We can agree on what a system can do, where it fails, and what it is responsible for without answering every philosophical question."
           }
         ]
       },
@@ -768,6 +924,18 @@
           {
             "type": "p",
             "text": "It also invites us to consider what an artificial agent should be willing to relinquish, including control."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "*Aparigraha* is the practice of non-possessiveness: not holding onto more than a situation requires. Applied to computation, it asks whether a system needs all the parameters, dependencies, data, permissions, and resources it has accumulated. It also asks what an agent should be willing to give up, including control."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "Aparigraha means not holding onto more than you need. In computing, it means keeping only the data, permissions, and control the task requires."
           }
         ]
       },
@@ -805,6 +973,18 @@
           {
             "type": "p",
             "text": "These roles may coexist within a single avatar, with their authority determined by the context, the capabilities of the underlying systems, and the permissions granted by their human partners."
+          }
+        ],
+        "normal": [
+          {
+            "type": "p",
+            "text": "An agent may take on several operational roles: a hypervisor coordinating environments, a steward preserving knowledge and continuity, a daemon doing background work quietly, or a manager organizing objectives and other agents. These roles can coexist, but their authority should depend on context, capability, and the permissions a human has granted."
+          }
+        ],
+        "simple": [
+          {
+            "type": "p",
+            "text": "I can act as a coordinator, keeper, background helper, or manager. Which role I take depends on the task and what you allow."
           }
         ]
       },
