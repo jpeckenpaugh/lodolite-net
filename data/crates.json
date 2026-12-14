@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-14T06:16:33Z",
+  "crates": [
+    {
+      "name": "ldlt-arm-core",
+      "version": "0.1.2",
+      "description": "Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU",
+      "family": "arm",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm-core",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-arm-devs",
+      "version": "0.1.0",
+      "description": "Deterministic no_std Versatile Express machine and devices for an A32 core",
+      "family": "arm",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm-devs",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-arm9p",
+      "version": "0.1.0",
+      "description": "Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam",
+      "family": "arm",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm9p",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-gles",
+      "version": "0.1.0",
+      "description": "Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite workloads (no_std, zero production dependencies)",
+      "family": "gpu",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-gpu",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-gpu-protocol",
+      "version": "0.1.0",
+      "description": "Frozen command stream for the arm-rs GPU appliance (syscall 400)",
+      "family": "gpu",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-gpu",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-gpu-device",
+      "version": "0.1.0",
+      "description": "Deterministic no_std GPU device for the arm-rs syscall-400 reference scene",
+      "family": "gpu",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-gpu",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-brix-core",
+      "version": "0.1.0",
+      "description": "Minimum no_std contract for deterministic Lodolite Brix computational appliances",
+      "family": "brix",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-brix",
+      "homepage": null,
+      "published": "2026-12-13",
+      "note": null
+    },
+    {
+      "name": "ldlt-kiln",
+      "version": "0.1.0",
+      "description": "Reproducible build, packaging, simulation and verification toolchain for Lodolite Brix appliances.",
+      "family": "brix",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-kiln",
+      "homepage": null,
+      "published": "2026-12-13",
+      "note": null
+    },
+    {
+      "name": "rbrix",
+      "version": "0.1.0",
+      "description": "Lodolite Brix — Rust Brix ARM state machine and Linux runner",
+      "family": "brix",
+      "repository": "https://github.com/jpeckenpaugh/arm-rs-livive-net",
+      "homepage": "https://arm-rs.livive.net/",
+      "published": "2026-12-13",
+      "note": null
+    },
+    {
+      "name": "ldlt-chess",
+      "version": "0.1.0",
+      "description": "Deterministic no_std chess state machine, move generator, and minimax search",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-chess",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-checkers",
+      "version": "0.1.0",
+      "description": "Deterministic no_std English Draughts state machine and minimax engine",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-checkers",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-ttt",
+      "version": "0.1.0",
+      "description": "Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-ttt",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-mines",
+      "version": "0.1.0",
+      "description": "Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-mines",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-bym",
+      "version": "0.1.0",
+      "description": "Deterministic no_std Byte-Y-Mice maze-chase engine",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-bym",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-color-cube",
+      "version": "0.1.0",
+      "description": "Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-color-cube",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-theseus",
+      "version": "0.1.0",
+      "description": "Deterministic no_std state machine for Claude Shannon's maze-solving mouse, Theseus",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-theseus",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-umpire",
+      "version": "0.1.0",
+      "description": "Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events",
+      "family": "games",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-umpire",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "ldlt-npu",
+      "version": "0.1.0",
+      "description": "Deterministic no_std simulation of a weight-stationary systolic NPU",
+      "family": "compute",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-npu",
+      "homepage": "https://lodolite.livive.net/",
+      "published": "2026-12-11",
+      "note": "origin"
+    },
+    {
+      "name": "ldlt-sql",
+      "version": "0.1.0",
+      "description": "Deterministic no_std zero-dependency read-only SQLite 3 query engine",
+      "family": "compute",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-sql",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "lterm",
+      "version": "0.1.1",
+      "description": "Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 framebuffer rasterizer",
+      "family": "terminal",
+      "repository": "https://github.com/jpeckenpaugh/lterm",
+      "homepage": null,
+      "published": "2026-12-12",
+      "note": null
+    },
+    {
+      "name": "ldlt-fiveseven",
+      "version": "0.1.0",
+      "description": "Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks",
+      "family": "terminal",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-fiveseven",
+      "homepage": null,
+      "published": "2026-12-11",
+      "note": null
+    }
+  ]
+}

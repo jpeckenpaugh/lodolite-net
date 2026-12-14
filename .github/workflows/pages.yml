@@ -22,11 +22,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Verify generated index is current
+        run: |
+          python3 scripts/build.py
+          git diff --exit-code -- index.html
       - name: Assemble static site
         run: |
           mkdir _site
-          cp -R CNAME .nojekyll index.html boot.js index-skin.js index-cube.webp lodolite.png boot.webp boot-small.webp boot-gem.png boot-small-gem.png frames _site/
-          test "$(find _site/frames -name '*.png' | wc -l)" -eq 200
+          cp -R CNAME .nojekyll index.html favicon.svg assets data _site/
+          test -f _site/index.html
+          test -f _site/assets/styles.css
+          test -f _site/data/crates.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

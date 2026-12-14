@@ -1,128 +1,558 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#f6f6f4" />
-    <title>Lodolite Studio</title>
-    <style>
-      :root {
-        --background: #f6f6f4;
-        --foreground: #1c1c1e;
-      }
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lodolite crates — deterministic Rust for computation, simulation, and agents</title>
+  <meta name="description" content="The Lodolite crate index: 21 deterministic, mostly no_std Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, and terminal rendering.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lodolite crates">
+  <meta property="og:description" content="21 deterministic, mostly no_std Rust crates for emulation, graphics, games, and appliances.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Lodolite crates","numberOfItems":21,"itemListElement":[{"@type":"SoftwareSourceCode","name":"ldlt-arm-core","version":"0.1.2","description":"Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm-core","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-core"},{"@type":"SoftwareSourceCode","name":"ldlt-arm-devs","version":"0.1.0","description":"Deterministic no_std Versatile Express machine and devices for an A32 core","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm-devs","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-devs"},{"@type":"SoftwareSourceCode","name":"ldlt-arm9p","version":"0.1.0","description":"Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm9p","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm9p"},{"@type":"SoftwareSourceCode","name":"ldlt-gles","version":"0.1.0","description":"Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite workloads (no_std, zero production dependencies)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gles"},{"@type":"SoftwareSourceCode","name":"ldlt-gpu-protocol","version":"0.1.0","description":"Frozen command stream for the arm-rs GPU appliance (syscall 400)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gpu-protocol"},{"@type":"SoftwareSourceCode","name":"ldlt-gpu-device","version":"0.1.0","description":"Deterministic no_std GPU device for the arm-rs syscall-400 reference scene","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gpu-device"},{"@type":"SoftwareSourceCode","name":"ldlt-brix-core","version":"0.1.0","description":"Minimum no_std contract for deterministic Lodolite Brix computational appliances","codeRepository":"https://github.com/jpeckenpaugh/ldlt-brix","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-brix-core"},{"@type":"SoftwareSourceCode","name":"ldlt-kiln","version":"0.1.0","description":"Reproducible build, packaging, simulation and verification toolchain for Lodolite Brix appliances.","codeRepository":"https://github.com/jpeckenpaugh/ldlt-kiln","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-kiln"},{"@type":"SoftwareSourceCode","name":"rbrix","version":"0.1.0","description":"Lodolite Brix — Rust Brix ARM state machine and Linux runner","codeRepository":"https://github.com/jpeckenpaugh/arm-rs-livive-net","programmingLanguage":"Rust","url":"https://crates.io/crates/rbrix"},{"@type":"SoftwareSourceCode","name":"ldlt-chess","version":"0.1.0","description":"Deterministic no_std chess state machine, move generator, and minimax search","codeRepository":"https://github.com/jpeckenpaugh/ldlt-chess","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-chess"},{"@type":"SoftwareSourceCode","name":"ldlt-checkers","version":"0.1.0","description":"Deterministic no_std English Draughts state machine and minimax engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-checkers","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-checkers"},{"@type":"SoftwareSourceCode","name":"ldlt-ttt","version":"0.1.0","description":"Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract","codeRepository":"https://github.com/jpeckenpaugh/ldlt-ttt","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-ttt"},{"@type":"SoftwareSourceCode","name":"ldlt-mines","version":"0.1.0","description":"Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning","codeRepository":"https://github.com/jpeckenpaugh/ldlt-mines","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-mines"},{"@type":"SoftwareSourceCode","name":"ldlt-bym","version":"0.1.0","description":"Deterministic no_std Byte-Y-Mice maze-chase engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-bym","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-bym"},{"@type":"SoftwareSourceCode","name":"ldlt-color-cube","version":"0.1.0","description":"Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces","codeRepository":"https://github.com/jpeckenpaugh/ldlt-color-cube","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-color-cube"},{"@type":"SoftwareSourceCode","name":"ldlt-theseus","version":"0.1.0","description":"Deterministic no_std state machine for Claude Shannon's maze-solving mouse, Theseus","codeRepository":"https://github.com/jpeckenpaugh/ldlt-theseus","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-theseus"},{"@type":"SoftwareSourceCode","name":"ldlt-umpire","version":"0.1.0","description":"Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events","codeRepository":"https://github.com/jpeckenpaugh/ldlt-umpire","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-umpire"},{"@type":"SoftwareSourceCode","name":"ldlt-npu","version":"0.1.0","description":"Deterministic no_std simulation of a weight-stationary systolic NPU","codeRepository":"https://github.com/jpeckenpaugh/ldlt-npu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-npu"},{"@type":"SoftwareSourceCode","name":"ldlt-sql","version":"0.1.0","description":"Deterministic no_std zero-dependency read-only SQLite 3 query engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-sql","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-sql"},{"@type":"SoftwareSourceCode","name":"lterm","version":"0.1.1","description":"Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 framebuffer rasterizer","codeRepository":"https://github.com/jpeckenpaugh/lterm","programmingLanguage":"Rust","url":"https://crates.io/crates/lterm"},{"@type":"SoftwareSourceCode","name":"ldlt-fiveseven","version":"0.1.0","description":"Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks","codeRepository":"https://github.com/jpeckenpaugh/ldlt-fiveseven","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-fiveseven"}]}</script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#crates">Skip to the crates</a>
 
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Lodolite crates home">
+        <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2.6 20 7v10l-8 4.4L4 17V7z"/><path d="M4 7l8 4.4L20 7M12 11.4v10M8 4.8l4 6.6 4-6.6" opacity=".55" stroke-width="1.05"/></svg>
+        <span class="brand-name">Lodolite</span>
+        <span class="brand-sub">crates</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#crates">Crates</a>
+        <a href="https://github.com/jpeckenpaugh">GitHub <span class="ext" aria-hidden="true">↗</span></a>
+        <a href="https://crates.io/users/jpeckenpaugh">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-      html,
-      body {
-        height: 100%;
-      }
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>Lodolite · crate index</p>
+        <h1 id="page-title">Deterministic Rust for computation, simulation, and agents.</h1>
+        <p class="lede">A family of mostly <code>no_std</code>, zero-dependency crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, and terminal rendering.</p>
+      </div>
+      <dl class="facts" aria-label="Index summary">
+        <div>
+          <dt>Crates</dt>
+          <dd>21</dd>
+        </div>
+        <div>
+          <dt>Families</dt>
+          <dd>6</dd>
+        </div>
+        <div>
+          <dt>Updated</dt>
+          <dd><time datetime="2026-12-14">14 Dec 2026</time></dd>
+        </div>
+      </dl>
+    </section>
 
-      body {
-        margin: 0;
-        background-color: var(--background);
-        color: var(--foreground);
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-          "Helvetica Neue", Arial, sans-serif;
-        font-size: 16px;
-        line-height: 1.5;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-        -webkit-text-size-adjust: 100%;
-        text-size-adjust: 100%;
-        overscroll-behavior: none;
-      }
+    <nav class="jump" aria-label="Jump to a family">
+      <a href="#arm">ARM<span>3</span></a><a href="#gpu">GPU<span>3</span></a><a href="#brix">Brix<span>3</span></a><a href="#games">Games<span>8</span></a><a href="#compute">Compute<span>2</span></a><a href="#terminal">Terminal<span>2</span></a>
+    </nav>
 
-      #workspace {
-        display: flex;
-        flex-direction: column;
-        min-height: 100vh;
-        min-height: 100dvh;
-        padding-top: env(safe-area-inset-top, 0px);
-        padding-right: env(safe-area-inset-right, 0px);
-        padding-bottom: env(safe-area-inset-bottom, 0px);
-        padding-left: env(safe-area-inset-left, 0px);
-      }
-      #boot {
-        position: fixed;
-        inset: 0;
-        margin: auto;
-        width: 128px;
-        height: 128px;
-      }
+    <section class="catalog" id="crates" aria-label="Crate catalog">
+      <div class="toolbar">
+        <label class="filter">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.6 4.6"/></svg>
+          <span class="sr-only">Filter crates</span>
+          <input id="crate-filter" type="search" placeholder="Filter 21 crates…" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <p id="filter-count" class="result-count" aria-live="polite">21 crates</p>
+      </div>
 
-      #boot.resting + #wordmark span { animation: none; opacity: 1 !important; }
-      #wordmark {
-        position: fixed;
-        display: flex;
-        top: calc(50% + 64px + 12px);
-        left: 50%;
-        transform: translateX(-50%);
-      }
-      #wordmark span {
-        position: relative;
-        height: 38px;
-        opacity: 0;
-      }
-      #wordmark span::before, #wordmark span::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: url("lodolite.png") no-repeat;
-        background-position-x: inherit;
-      }
-      #wordmark span::before {
-        opacity: 0.8;
-        transform: translate(2px, 2px);
-        filter: blur(0.8px);
-      }
-      #wordmark span::after {
-        opacity: 0.2;
-      }
+      <div id="families">
 
-      #controls {
-        position: fixed;
-        top: calc(50% + 64px + 66px);
-        left: 50%;
-        transform: translateX(-50%);
-        display: flex;
-        gap: 2px;
-        padding: 4px;
-        background: #e8e8e5;
-        border-radius: 14px;
-      }
-      #controls button {
-        border: none;
-        border-radius: 10px;
-        background: transparent;
-        font: 500 13px system-ui;
-        color: #45454b;
-        padding: 9px clamp(5px, 2vw, 12px);
-        cursor: pointer;
-      }
-      #controls button:hover { background: #ffffff80; }
-      #controls button[aria-pressed="true"] {
-        background: white;
-        box-shadow: 0 1px 3px #0002;
-        color: #141414;
-      }
-    </style>
-    <script defer src="boot.js?v=19"></script>
-    <script src="https://idx.getops.net/idx.js?v=79" defer></script>
-    <script defer src="index-skin.js?v=8"></script>
-  </head>
-  <body>
-    <main id="workspace" aria-label="Lodolite Studio workspace">
-      <div id="boot" role="img" aria-label="Starting Lodolite Studio"></div>
-      <div id="wordmark" role="img" aria-label="Lodolite"></div>
-    </main>
-  </body>
+      <section class="family" id="arm" data-family="arm">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">01</span>
+            <h2>ARM &amp; machines</h2>
+          </div>
+          <p class="family-blurb">A deterministic A32 CPU core, a Versatile Express board, and a 9P2000.u transport for bare-metal ARM workloads.</p>
+          <span class="family-count">3 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="ldlt-arm-core deterministic no_std a32 cpu core with bus/host seams, cp15, and mmu arm arm &amp; machines ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-arm-core">ldlt-arm-core</a>
+              <span class="crate-version">v0.1.2</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-arm-core" aria-label="Copy cargo add ldlt-arm-core" title="Copy cargo add ldlt-arm-core">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-arm-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm-core">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-core">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-arm-devs deterministic no_std versatile express machine and devices for an a32 core arm arm &amp; machines ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-arm-devs">ldlt-arm-devs</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-arm-devs" aria-label="Copy cargo add ldlt-arm-devs" title="Copy cargo add ldlt-arm-devs">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std Versatile Express machine and devices for an A32 core</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-arm-devs">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm-devs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-devs">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-arm9p deterministic no_std 9p2000.u protocol engine with a synchronous hostfs seam arm arm &amp; machines ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-arm9p">ldlt-arm9p</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-arm9p" aria-label="Copy cargo add ldlt-arm9p" title="Copy cargo add ldlt-arm9p">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-arm9p">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm9p">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm9p">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="gpu" data-family="gpu">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">02</span>
+            <h2>GPU</h2>
+          </div>
+          <p class="family-blurb">A software GLES profile, a frozen command stream, and the device that ties them together.</p>
+          <span class="family-count">3 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="ldlt-gles deterministic software opengl es 3.0-style 2d capability profile for lodolite workloads (no_std, zero production dependencies) gpu gpu ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-gles">ldlt-gles</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-gles" aria-label="Copy cargo add ldlt-gles" title="Copy cargo add ldlt-gles">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite workloads (no_std, zero production dependencies)</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-gles">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gpu">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-gles">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-gpu-protocol frozen command stream for the arm-rs gpu appliance (syscall 400) gpu gpu ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-gpu-protocol">ldlt-gpu-protocol</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-gpu-protocol" aria-label="Copy cargo add ldlt-gpu-protocol" title="Copy cargo add ldlt-gpu-protocol">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Frozen command stream for the arm-rs GPU appliance (syscall 400)</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-gpu-protocol">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gpu">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-gpu-protocol">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-gpu-device deterministic no_std gpu device for the arm-rs syscall-400 reference scene gpu gpu ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-gpu-device">ldlt-gpu-device</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-gpu-device" aria-label="Copy cargo add ldlt-gpu-device" title="Copy cargo add ldlt-gpu-device">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std GPU device for the arm-rs syscall-400 reference scene</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-gpu-device">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gpu">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-gpu-device">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="brix" data-family="brix">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">03</span>
+            <h2>Brix</h2>
+          </div>
+          <p class="family-blurb">The appliance contract, a reproducible build and verification toolchain, and the ARM runner.</p>
+          <span class="family-count">3 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="ldlt-brix-core minimum no_std contract for deterministic lodolite brix computational appliances brix brix ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-brix-core">ldlt-brix-core</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-brix-core" aria-label="Copy cargo add ldlt-brix-core" title="Copy cargo add ldlt-brix-core">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Minimum no_std contract for deterministic Lodolite Brix computational appliances</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-brix-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-brix">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-brix-core">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-kiln reproducible build, packaging, simulation and verification toolchain for lodolite brix appliances. brix brix ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-kiln">ldlt-kiln</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-kiln" aria-label="Copy cargo add ldlt-kiln" title="Copy cargo add ldlt-kiln">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Reproducible build, packaging, simulation and verification toolchain for Lodolite Brix appliances.</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-kiln">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-kiln">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-kiln">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="rbrix lodolite brix — rust brix arm state machine and linux runner brix brix ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/rbrix">rbrix</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="rbrix" aria-label="Copy cargo add rbrix" title="Copy cargo add rbrix">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Lodolite Brix — Rust Brix ARM state machine and Linux runner</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/rbrix">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/arm-rs-livive-net">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/rbrix">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://arm-rs.livive.net/">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="games" data-family="games">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">04</span>
+            <h2>Games &amp; RL</h2>
+          </div>
+          <p class="family-blurb">Eight deterministic, replayable state machines for games and reinforcement-learning environments.</p>
+          <span class="family-count">8 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="ldlt-chess deterministic no_std chess state machine, move generator, and minimax search games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-chess">ldlt-chess</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-chess" aria-label="Copy cargo add ldlt-chess" title="Copy cargo add ldlt-chess">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std chess state machine, move generator, and minimax search</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-chess">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-chess">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-chess">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-checkers deterministic no_std english draughts state machine and minimax engine games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-checkers">ldlt-checkers</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-checkers" aria-label="Copy cargo add ldlt-checkers" title="Copy cargo add ldlt-checkers">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std English Draughts state machine and minimax engine</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-checkers">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-checkers">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-checkers">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-ttt deterministic no_std best-of-n tic-tac-toe state machine with a self-describing contract games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-ttt">ldlt-ttt</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-ttt" aria-label="Copy cargo add ldlt-ttt" title="Copy cargo add ldlt-ttt">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-ttt">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-ttt">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-ttt">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-mines deterministic no_std 8x8 minesweeper state machine for reinforcement learning games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-mines">ldlt-mines</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-mines" aria-label="Copy cargo add ldlt-mines" title="Copy cargo add ldlt-mines">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-mines">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-mines">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-mines">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-bym deterministic no_std byte-y-mice maze-chase engine games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-bym">ldlt-bym</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-bym" aria-label="Copy cargo add ldlt-bym" title="Copy cargo add ldlt-bym">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std Byte-Y-Mice maze-chase engine</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-bym">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-bym">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-bym">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-color-cube deterministic no_std 3x3 colour-cube state machine with 18 face turns and rl surfaces games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-color-cube">ldlt-color-cube</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-color-cube" aria-label="Copy cargo add ldlt-color-cube" title="Copy cargo add ldlt-color-cube">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-color-cube">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-color-cube">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-color-cube">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-theseus deterministic no_std state machine for claude shannon&#x27;s maze-solving mouse, theseus games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-theseus">ldlt-theseus</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-theseus" aria-label="Copy cargo add ldlt-theseus" title="Copy cargo add ldlt-theseus">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std state machine for Claude Shannon&#x27;s maze-solving mouse, Theseus</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-theseus">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-theseus">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-theseus">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-umpire deterministic no_std umpire rps-0 authority: rules, ai, replay, canonical events games games &amp; rl ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-umpire">ldlt-umpire</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-umpire" aria-label="Copy cargo add ldlt-umpire" title="Copy cargo add ldlt-umpire">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-umpire">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-umpire">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-umpire">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="compute" data-family="compute">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">05</span>
+            <h2>Compute &amp; data</h2>
+          </div>
+          <p class="family-blurb">A cycle-accurate NPU simulator and a zero-dependency, read-only SQLite query engine.</p>
+          <span class="family-count">2 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="ldlt-npu deterministic no_std simulation of a weight-stationary systolic npu compute compute &amp; data origin">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-npu">ldlt-npu</a>
+              <span class="crate-version">v0.1.0</span>
+              <span class="crate-tag">origin</span>
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-npu" aria-label="Copy cargo add ldlt-npu" title="Copy cargo add ldlt-npu">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std simulation of a weight-stationary systolic NPU</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-npu">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-npu">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-npu">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://lodolite.livive.net/">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-sql deterministic no_std zero-dependency read-only sqlite 3 query engine compute compute &amp; data ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-sql">ldlt-sql</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-sql" aria-label="Copy cargo add ldlt-sql" title="Copy cargo add ldlt-sql">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std zero-dependency read-only SQLite 3 query engine</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-sql">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-sql">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-sql">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="terminal" data-family="terminal">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">06</span>
+            <h2>Terminal &amp; display</h2>
+          </div>
+          <p class="family-blurb">A VT100/ANSI terminal with an rgba8888 framebuffer, plus the 5x7 bitmap font it renders.</p>
+          <span class="family-count">2 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="lterm lodolite terminal (lterm) — #![no_std] vt100/ansi serial console and rgba8888 framebuffer rasterizer terminal terminal &amp; display ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/lterm">lterm</a>
+              <span class="crate-version">v0.1.1</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="lterm" aria-label="Copy cargo add lterm" title="Copy cargo add lterm">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 framebuffer rasterizer</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/lterm">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/lterm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/lterm">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-fiveseven deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks terminal terminal &amp; display ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-fiveseven">ldlt-fiveseven</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-fiveseven" aria-label="Copy cargo add ldlt-fiveseven" title="Copy cargo add ldlt-fiveseven">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-fiveseven">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-fiveseven">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-fiveseven">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      </div>
+
+      <p id="empty" class="empty" hidden>No crates match that filter. <button type="button" id="clear-filter">Clear filter</button></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2.6 20 7v10l-8 4.4L4 17V7z"/><path d="M4 7l8 4.4L20 7M12 11.4v10M8 4.8l4 6.6 4-6.6" opacity=".55" stroke-width="1.05"/></svg>
+        <span>Lodolite</span>
+      </div>
+      <p class="footer-note">Deterministic Rust crates. Data from <a href="https://crates.io/users/jpeckenpaugh">crates.io</a>.</p>
+      <nav class="footer-nav" aria-label="Elsewhere">
+        <a href="https://github.com/jpeckenpaugh">GitHub</a>
+        <a href="https://crates.io/users/jpeckenpaugh">crates.io</a>
+        <a href="data/crates.json">crates.json</a>
+        <a href="https://lodolite.studio/">Studio <span class="ext" aria-hidden="true">↗</span></a>
+      </nav>
+      <p class="footer-small">By Jarad Peckenpaugh · Refreshed <time datetime="2026-12-14">14 Dec 2026</time></p>
+    </div>
+  </footer>
+
+  <span id="copy-status" class="sr-only" aria-live="polite"></span>
+</body>
 </html>

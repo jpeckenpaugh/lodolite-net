@@ -1,5 +1,61 @@
-# Lodolite
+# lodolite.net
 
-Static site for [lodolite.net](https://lodolite.net/), initialized from lodolite-studio commit 37976b5. Pushes to main deploy via GitHub Pages.
+Static crate index for [lodolite.net](https://lodolite.net/), grouped by family.
 
-Run `python3 -m http.server 8975 --bind 127.0.0.1` and open http://127.0.0.1:8975/ for a local preview.
+## Preview
+
+```sh
+python3 -m http.server 8975 --bind 127.0.0.1
+```
+
+Open <http://127.0.0.1:8975/>.
+
+## Structure
+
+```
+index.html          generated; do not edit by hand
+assets/styles.css   layout and theme
+assets/app.js       filter + copy cargo add
+data/families.json  family order, labels, blurbs
+data/crates.json    crate metadata and family assignments
+scripts/build.py    regenerate index.html from data
+scripts/refresh.py  refresh crates.io metadata, preserve manual fields
+```
+
+## Updating crates
+
+Refresh metadata from crates.io:
+
+```sh
+python3 scripts/refresh.py
+```
+
+New crates are added with `family: "unfiled"` and `note: "new"`, so they still
+appear on the page under an **Unfiled** section. Assign a `family` in
+`data/crates.json`, remove the note if desired, then rebuild:
+
+```sh
+python3 scripts/build.py
+```
+
+`refresh.py --build` does both in one step.
+
+Manual fields preserved across refreshes: `family`, `note`. API fields
+refreshed: `version`, `description`, `repository`, `homepage`, `published`.
+
+Family ids live in `data/families.json`: `arm`, `gpu`, `brix`, `games`,
+`compute`, `terminal`.
+
+## Deploy
+
+Pushes to `main` deploy through GitHub Pages (`.github/workflows/pages.yml`).
+The workflow rebuilds `index.html` and fails if the committed output is stale.
+Only `index.html`, `favicon.svg`, `assets/`, `data/`, `CNAME`, and `.nojekyll`
+are published.
+
+## Notes
+
+- No runtime crates.io calls. The committed `data/crates.json` is the source.
+- The page is static HTML generated at build time; JS is only for filtering and
+  copying `cargo add <crate>`.
+- `index.html` is generated, so edit the build script or data, not the output.
