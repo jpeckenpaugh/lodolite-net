@@ -16,6 +16,8 @@ Open <http://127.0.0.1:8975/>.
 index.html          generated; do not edit by hand
 assets/styles.css   layout and theme
 assets/app.js       filter + copy cargo add
+assets/index-cube.js  swaps INDEX's body for the Lodolite Studio cube sprite
+assets/index-cube.webp  cube animation sprite sheet
 data/families.json  family order, labels, blurbs
 data/crates.json    crate metadata and family assignments
 scripts/build.py    regenerate index.html from data

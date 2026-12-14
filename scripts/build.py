@@ -216,6 +216,7 @@ def build() -> None:
   <script type="application/ld+json">{item_list_json}</script>
   <script src="assets/app.js" defer></script>
   <script src="https://idx.getops.net/idx.js?v=80" defer></script>
+  <script src="assets/index-cube.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#crates">Skip to the crates</a>
