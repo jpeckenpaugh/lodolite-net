@@ -215,10 +215,11 @@ def build() -> None:
   <link rel="stylesheet" href="assets/styles.css">
   <script type="application/ld+json">{item_list_json}</script>
   <script src="assets/app.js" defer></script>
-  <script src="https://idx.getops.net/idx.js?v=80" defer></script>
-  <script src="assets/index-cube.js" defer></script>
+  <script src="https://idx.getops.net/idx.js?v=09b036b" defer></script>
+  <script src="assets/index-cube.js?v=2" defer></script>
 </head>
 <body>
+  <div id="idx-avatar-stage" aria-hidden="true" style="position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:999998;width:26px;height:26px;line-height:0;pointer-events:none"><svg viewBox="0 0 52 52" aria-hidden="true" focusable="false" style="display:block;width:100%;height:100%;filter:drop-shadow(0 0 3px rgba(255,255,255,.5))"><circle cx="20" cy="26" r="2.6" fill="#0a0b0e"></circle><circle cx="32" cy="26" r="2.6" fill="#0a0b0e"></circle></svg></div>
   <a class="skip-link" href="#crates">Skip to the crates</a>
 
   <header class="site-header">
