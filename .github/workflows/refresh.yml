@@ -1,0 +1,42 @@
+name: Refresh crate index
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: crate-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Refresh metadata from crates.io
+        run: python3 scripts/refresh.py --build
+      - name: Open pull request if metadata changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/crates.json index.html; then
+            echo "No metadata changes."
+            exit 0
+          fi
+          branch="automation/crate-refresh-$(date -u +%Y%m%d%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/crates.json index.html
+          git commit -m "Refresh crate index from crates.io"
+          git push origin "$branch"
+          gh pr create \
+            --base main \
+            --head "$branch" \
+            --title "Refresh crate index from crates.io" \
+            --body "Automated refresh of \`data/crates.json\` and \`index.html\` from crates.io. New crates appear under **Unfiled** until a family is assigned."

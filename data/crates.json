@@ -1,32 +1,35 @@
 {
-  "generated_at": "2026-12-14T06:16:33Z",
+  "generated_at": "2026-12-17T23:58:33Z",
+  "ignored": [
+    "ldlt-numrust"
+  ],
   "crates": [
     {
       "name": "ldlt-arm-core",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU",
       "family": "arm",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-arm-core",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm",
       "homepage": null,
       "published": "2026-12-12",
       "note": null
     },
     {
       "name": "ldlt-arm-devs",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std Versatile Express machine and devices for an A32 core",
       "family": "arm",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-arm-devs",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm",
       "homepage": null,
       "published": "2026-12-12",
       "note": null
     },
     {
       "name": "ldlt-arm9p",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam",
       "family": "arm",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-arm9p",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm",
       "homepage": null,
       "published": "2026-12-12",
       "note": null
@@ -83,90 +86,90 @@
     },
     {
       "name": "rbrix",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Lodolite Brix — Rust Brix ARM state machine and Linux runner",
       "family": "brix",
-      "repository": "https://github.com/jpeckenpaugh/arm-rs-livive-net",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm",
       "homepage": "https://arm-rs.livive.net/",
       "published": "2026-12-13",
       "note": null
     },
     {
       "name": "ldlt-chess",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std chess state machine, move generator, and minimax search",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-chess",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-checkers",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std English Draughts state machine and minimax engine",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-checkers",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-ttt",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-ttt",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-mines",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-mines",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-bym",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std Byte-Y-Mice maze-chase engine",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-bym",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-color-cube",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-color-cube",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-theseus",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std state machine for Claude Shannon's maze-solving mouse, Theseus",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-theseus",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
     },
     {
       "name": "ldlt-umpire",
-      "version": "0.1.0",
+      "version": "0.1.3",
       "description": "Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events",
       "family": "games",
-      "repository": "https://github.com/jpeckenpaugh/ldlt-umpire",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-games",
       "homepage": null,
       "published": "2026-12-11",
       "note": null
@@ -203,12 +206,472 @@
     },
     {
       "name": "ldlt-fiveseven",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks",
       "family": "terminal",
       "repository": "https://github.com/jpeckenpaugh/ldlt-fiveseven",
       "homepage": null,
       "published": "2026-12-11",
+      "note": null
+    },
+    {
+      "name": "gfy",
+      "version": "0.2.1",
+      "description": "Deterministic knowledge-graph CLI for codebases, with GitHub snapshot builds and queries",
+      "family": "graph",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-gfy",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-gfy",
+      "published": "2026-12-16",
+      "note": null
+    },
+    {
+      "name": "gfy-core",
+      "version": "0.2.1",
+      "description": "Dependency-free no_std knowledge-graph engine with resolution, clustering, queries, and binary/JSON codecs",
+      "family": "graph",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-gfy",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-gfy",
+      "published": "2026-12-16",
+      "note": null
+    },
+    {
+      "name": "gfy-parse",
+      "version": "0.2.1",
+      "description": "Tree-sitter AST extractors and multi-language parsers for gfy knowledge graphs",
+      "family": "graph",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-gfy",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-gfy",
+      "published": "2026-12-16",
+      "note": null
+    },
+    {
+      "name": "grail",
+      "version": "0.2.1",
+      "description": "GRAIL native host and CLI",
+      "family": "graph",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-grail",
+      "homepage": "https://grail.lodolite.net",
+      "published": "2026-12-16",
+      "note": null
+    },
+    {
+      "name": "grail-core",
+      "version": "0.2.1",
+      "description": "Portable temporal state machine for GRAIL (no Git I/O or networking)",
+      "family": "graph",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-grail",
+      "homepage": "https://grail.lodolite.net",
+      "published": "2026-12-16",
+      "note": null
+    },
+    {
+      "name": "ldlt-arm-linux",
+      "version": "0.1.0",
+      "description": "Reusable no_std Linux boot layer for the deterministic ldlt-arm A32 stack",
+      "family": "arm",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm",
+      "homepage": null,
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "ldlt-arm-linux-wasm",
+      "version": "0.1.0",
+      "description": "wasm32 VExpress machine that boots Linux to a BusyBox shell over a terminal",
+      "family": "arm",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-arm",
+      "homepage": null,
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia",
+      "version": "0.1.3",
+      "description": "Rust port of limpia: Spanish and Latin American pretraining data curation",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-ao",
+      "version": "0.1.0",
+      "description": "Angolan PII rules (BI, NIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-ar",
+      "version": "0.1.0",
+      "description": "Argentine PII rules (CUIT/CUIL, DNI and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-bo",
+      "version": "0.1.0",
+      "description": "Bolivian PII rules (CI, NIT and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-br",
+      "version": "0.1.0",
+      "description": "Brazilian PII rules (CPF, CNPJ and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-cl",
+      "version": "0.1.0",
+      "description": "Chilean PII rules (RUT and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-co",
+      "version": "0.1.0",
+      "description": "Colombian PII rules (NIT, cédula and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-core",
+      "version": "0.1.0",
+      "description": "Reusable, dependency-free PII scrubbing engine and rule API for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-cr",
+      "version": "0.1.0",
+      "description": "Costa Rican PII rules (cédula, DIMEX and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-cu",
+      "version": "0.1.0",
+      "description": "Cuban PII rules (carné de identidad and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-cv",
+      "version": "0.1.0",
+      "description": "Cabo Verde PII rules (BI, NIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-do",
+      "version": "0.1.0",
+      "description": "Dominican Republic PII rules (cédula, RNC and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-ec",
+      "version": "0.1.0",
+      "description": "Ecuadorian PII rules (cedula, RUC and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-es",
+      "version": "0.1.0",
+      "description": "Spanish PII rules (DNI, NIE, CIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-gq",
+      "version": "0.1.0",
+      "description": "Equatorial Guinea PII rules (DNI, NIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-gt",
+      "version": "0.1.0",
+      "description": "Guatemalan PII rules (DPI/CUI, NIT and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-gw",
+      "version": "0.1.0",
+      "description": "Guinea-Bissau PII rules (BI, NIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-hn",
+      "version": "0.1.0",
+      "description": "Honduran PII rules (DNI, RTN and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-mx",
+      "version": "0.1.0",
+      "description": "Mexican PII rules (CURP, RFC and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-mz",
+      "version": "0.1.0",
+      "description": "Mozambican PII rules (BI, NUIT and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-ni",
+      "version": "0.1.0",
+      "description": "Nicaraguan PII rules (cédula, RUC and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-pa",
+      "version": "0.1.0",
+      "description": "Panamanian PII rules (cédula, RUC and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-pe",
+      "version": "0.1.0",
+      "description": "Peruvian PII rules (RUC, DNI and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-pt",
+      "version": "0.1.0",
+      "description": "Portuguese PII rules (NIF, CC and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-py",
+      "version": "0.1.0",
+      "description": "Paraguayan PII detection rules (CI, RUC, phone) for the limpia PII engine",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-st",
+      "version": "0.1.0",
+      "description": "São Tomé and Príncipe PII rules (BI, NIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-sv",
+      "version": "0.1.0",
+      "description": "Salvadoran PII rules (DUI, NIT and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-tl",
+      "version": "0.1.0",
+      "description": "Timor-Leste PII rules (BI, NIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-uy",
+      "version": "0.1.0",
+      "description": "Uruguayan PII rules (CI, RUT and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "limpia-pii-ve",
+      "version": "0.1.0",
+      "description": "Venezuelan PII rules (cédula de identidad, RIF and phone numbers) for limpia",
+      "family": "curation",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-limpia-rs",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "numrust",
+      "version": "0.2.0",
+      "description": "no_std, unsafe-free NumPy-compatible RNG, dtypes, arrays, math, FFT, and linear algebra",
+      "family": "numerics",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "published": "2026-12-14",
+      "note": null
+    },
+    {
+      "name": "numrust-array",
+      "version": "0.1.0",
+      "description": "no_std NumPy 2.5.5 shape, stride, view, slicing, broadcasting, and assignment semantics",
+      "family": "numerics",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "numrust-core",
+      "version": "0.1.0",
+      "description": "no_std NumPy 2.5.5 dtype, NEP 50 promotion, casting, and scalar conversion core",
+      "family": "numerics",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "numrust-fft",
+      "version": "0.1.0",
+      "description": "no_std NumPy-compatible FFT operations",
+      "family": "numerics",
+      "repository": null,
+      "homepage": null,
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "numrust-linalg",
+      "version": "0.1.0",
+      "description": "no_std NumPy-compatible linear algebra operations",
+      "family": "numerics",
+      "repository": null,
+      "homepage": null,
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "numrust-math",
+      "version": "0.1.0",
+      "description": "Deterministic no_std elementary math functions matching NumPy 2.5.5 math ufunc semantics",
+      "family": "numerics",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "numrust-random",
+      "version": "0.1.0",
+      "description": "no_std port of NumPy's SeedSequence and PCG64 bit generator",
+      "family": "numerics",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "numrust-ufunc",
+      "version": "0.1.0",
+      "description": "no_std NumPy 2.5.5 broadcasting ufuncs, reductions, sorting, unique, and concatenate/stack",
+      "family": "numerics",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "homepage": "https://github.com/jpeckenpaugh/ldlt-numrust",
+      "published": "2026-12-15",
+      "note": null
+    },
+    {
+      "name": "pacn",
+      "version": "0.1.0",
+      "description": "Lodolite Packing Utility — deterministic no_std DEFLATE, zlib, ZIP, GZIP, LZ4, Snappy, and RLE codec",
+      "family": "compute",
+      "repository": "https://github.com/jpeckenpaugh/ldlt-pacn",
+      "homepage": null,
+      "published": "2026-12-14",
       "note": null
     }
   ]

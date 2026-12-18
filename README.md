@@ -40,13 +40,24 @@ appear on the page under an **Unfiled** section. Assign a `family` in
 python3 scripts/build.py
 ```
 
-`refresh.py --build` does both in one step.
+`refresh.py --build` does both in one step. The script leaves `data/crates.json`
+untouched when nothing changed.
 
-Manual fields preserved across refreshes: `family`, `note`. API fields
-refreshed: `version`, `description`, `repository`, `homepage`, `published`.
+Manual fields preserved across refreshes: `family`, `note`, and `homepage`
+when crates.io returns no homepage. API fields refreshed: `version`,
+`description`, `repository`, `homepage`, `published`.
+
+Crates listed in the top-level `ignored` array of `data/crates.json` are
+skipped (used for legacy placeholders such as `ldlt-numrust` 0.0.0).
+
+Check for metadata drift without writing anything:
+
+```sh
+python3 scripts/refresh.py --check
+```
 
 Family ids live in `data/families.json`: `arm`, `gpu`, `brix`, `games`,
-`compute`, `terminal`.
+`compute`, `terminal`, `numerics`, `curation`, `graph`.
 
 ## Deploy
 
@@ -54,6 +65,10 @@ Pushes to `main` deploy through GitHub Pages (`.github/workflows/pages.yml`).
 The workflow rebuilds `index.html` and fails if the committed output is stale.
 Only `index.html`, `favicon.svg`, `assets/`, `data/`, `CNAME`, and `.nojekyll`
 are published.
+
+A scheduled workflow (`.github/workflows/refresh.yml`) runs `refresh.py --build`
+daily and opens a pull request when crates.io metadata changes. New crates land
+under **Unfiled** until someone assigns a family.
 
 ## Notes
 

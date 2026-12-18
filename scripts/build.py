@@ -204,13 +204,13 @@ def build() -> None:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lodolite crates — deterministic Rust for computation, simulation, and agents</title>
-  <meta name="description" content="The Lodolite crate index: {total} deterministic, mostly no_std Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, and terminal rendering.">
+  <meta name="description" content="The Lodolite crate index: {total} deterministic, mostly no_std Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, numerics, data curation, knowledge graphs, and terminal rendering.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lodolite crates">
-  <meta property="og:description" content="{total} deterministic, mostly no_std Rust crates for emulation, graphics, games, and appliances.">
+  <meta property="og:description" content="{total} deterministic, mostly no_std Rust crates for emulation, graphics, games, appliances, numerics, data curation, and knowledge graphs.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
   <script type="application/ld+json">{item_list_json}</script>
@@ -242,7 +242,7 @@ def build() -> None:
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>Lodolite · crate index</p>
         <h1 id="page-title">Deterministic Rust for computation, simulation, and agents.</h1>
-        <p class="lede">A family of mostly <code>no_std</code>, zero-dependency crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, and terminal rendering.</p>
+        <p class="lede">A family of mostly <code>no_std</code>, deterministic Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, numerics, data curation, knowledge graphs, and terminal rendering.</p>
       </div>
       <dl class="facts" aria-label="Index summary">
         <div>

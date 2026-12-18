@@ -3,7 +3,7 @@
     {
       "id": "arm",
       "label": "ARM & machines",
-      "blurb": "A deterministic A32 CPU core, a Versatile Express board, and a 9P2000.u transport for bare-metal ARM workloads.",
+      "blurb": "A deterministic A32 CPU core, a Versatile Express board, a Linux boot layer, and a 9P2000.u transport for bare-metal ARM workloads.",
       "order": 1
     },
     {
@@ -27,7 +27,7 @@
     {
       "id": "compute",
       "label": "Compute & data",
-      "blurb": "A cycle-accurate NPU simulator and a zero-dependency, read-only SQLite query engine.",
+      "blurb": "A cycle-accurate NPU simulator, a zero-dependency, read-only SQLite query engine, and a deterministic compression codec suite.",
       "order": 5
     },
     {
@@ -35,6 +35,24 @@
       "label": "Terminal & display",
       "blurb": "A VT100/ANSI terminal with an rgba8888 framebuffer, plus the 5x7 bitmap font it renders.",
       "order": 6
+    },
+    {
+      "id": "numerics",
+      "label": "Numerics",
+      "blurb": "no_std, NumPy-compatible numerics: RNG, dtypes, arrays, broadcasting ufuncs, math, FFT, and linear algebra.",
+      "order": 7
+    },
+    {
+      "id": "curation",
+      "label": "Data curation",
+      "blurb": "The limpia Rust port and its Spanish and Latin American PII rule packs for pretraining data curation.",
+      "order": 8
+    },
+    {
+      "id": "graph",
+      "label": "Graphs & knowledge",
+      "blurb": "A deterministic knowledge-graph engine, CLI, and parser, plus GRAIL's repository index and temporal state machine.",
+      "order": 9
     }
   ]
 }

@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lodolite crates — deterministic Rust for computation, simulation, and agents</title>
-  <meta name="description" content="The Lodolite crate index: 21 deterministic, mostly no_std Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, and terminal rendering.">
+  <meta name="description" content="The Lodolite crate index: 67 deterministic, mostly no_std Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, numerics, data curation, knowledge graphs, and terminal rendering.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lodolite crates">
-  <meta property="og:description" content="21 deterministic, mostly no_std Rust crates for emulation, graphics, games, and appliances.">
+  <meta property="og:description" content="67 deterministic, mostly no_std Rust crates for emulation, graphics, games, appliances, numerics, data curation, and knowledge graphs.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Lodolite crates","numberOfItems":21,"itemListElement":[{"@type":"SoftwareSourceCode","name":"ldlt-arm-core","version":"0.1.2","description":"Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm-core","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-core"},{"@type":"SoftwareSourceCode","name":"ldlt-arm-devs","version":"0.1.0","description":"Deterministic no_std Versatile Express machine and devices for an A32 core","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm-devs","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-devs"},{"@type":"SoftwareSourceCode","name":"ldlt-arm9p","version":"0.1.0","description":"Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm9p","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm9p"},{"@type":"SoftwareSourceCode","name":"ldlt-gles","version":"0.1.0","description":"Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite workloads (no_std, zero production dependencies)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gles"},{"@type":"SoftwareSourceCode","name":"ldlt-gpu-protocol","version":"0.1.0","description":"Frozen command stream for the arm-rs GPU appliance (syscall 400)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gpu-protocol"},{"@type":"SoftwareSourceCode","name":"ldlt-gpu-device","version":"0.1.0","description":"Deterministic no_std GPU device for the arm-rs syscall-400 reference scene","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gpu-device"},{"@type":"SoftwareSourceCode","name":"ldlt-brix-core","version":"0.1.0","description":"Minimum no_std contract for deterministic Lodolite Brix computational appliances","codeRepository":"https://github.com/jpeckenpaugh/ldlt-brix","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-brix-core"},{"@type":"SoftwareSourceCode","name":"ldlt-kiln","version":"0.1.0","description":"Reproducible build, packaging, simulation and verification toolchain for Lodolite Brix appliances.","codeRepository":"https://github.com/jpeckenpaugh/ldlt-kiln","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-kiln"},{"@type":"SoftwareSourceCode","name":"rbrix","version":"0.1.0","description":"Lodolite Brix — Rust Brix ARM state machine and Linux runner","codeRepository":"https://github.com/jpeckenpaugh/arm-rs-livive-net","programmingLanguage":"Rust","url":"https://crates.io/crates/rbrix"},{"@type":"SoftwareSourceCode","name":"ldlt-chess","version":"0.1.0","description":"Deterministic no_std chess state machine, move generator, and minimax search","codeRepository":"https://github.com/jpeckenpaugh/ldlt-chess","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-chess"},{"@type":"SoftwareSourceCode","name":"ldlt-checkers","version":"0.1.0","description":"Deterministic no_std English Draughts state machine and minimax engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-checkers","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-checkers"},{"@type":"SoftwareSourceCode","name":"ldlt-ttt","version":"0.1.0","description":"Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract","codeRepository":"https://github.com/jpeckenpaugh/ldlt-ttt","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-ttt"},{"@type":"SoftwareSourceCode","name":"ldlt-mines","version":"0.1.0","description":"Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning","codeRepository":"https://github.com/jpeckenpaugh/ldlt-mines","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-mines"},{"@type":"SoftwareSourceCode","name":"ldlt-bym","version":"0.1.0","description":"Deterministic no_std Byte-Y-Mice maze-chase engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-bym","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-bym"},{"@type":"SoftwareSourceCode","name":"ldlt-color-cube","version":"0.1.0","description":"Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces","codeRepository":"https://github.com/jpeckenpaugh/ldlt-color-cube","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-color-cube"},{"@type":"SoftwareSourceCode","name":"ldlt-theseus","version":"0.1.0","description":"Deterministic no_std state machine for Claude Shannon's maze-solving mouse, Theseus","codeRepository":"https://github.com/jpeckenpaugh/ldlt-theseus","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-theseus"},{"@type":"SoftwareSourceCode","name":"ldlt-umpire","version":"0.1.0","description":"Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events","codeRepository":"https://github.com/jpeckenpaugh/ldlt-umpire","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-umpire"},{"@type":"SoftwareSourceCode","name":"ldlt-npu","version":"0.1.0","description":"Deterministic no_std simulation of a weight-stationary systolic NPU","codeRepository":"https://github.com/jpeckenpaugh/ldlt-npu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-npu"},{"@type":"SoftwareSourceCode","name":"ldlt-sql","version":"0.1.0","description":"Deterministic no_std zero-dependency read-only SQLite 3 query engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-sql","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-sql"},{"@type":"SoftwareSourceCode","name":"lterm","version":"0.1.1","description":"Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 framebuffer rasterizer","codeRepository":"https://github.com/jpeckenpaugh/lterm","programmingLanguage":"Rust","url":"https://crates.io/crates/lterm"},{"@type":"SoftwareSourceCode","name":"ldlt-fiveseven","version":"0.1.0","description":"Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks","codeRepository":"https://github.com/jpeckenpaugh/ldlt-fiveseven","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-fiveseven"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Lodolite crates","numberOfItems":67,"itemListElement":[{"@type":"SoftwareSourceCode","name":"ldlt-arm-core","version":"0.1.3","description":"Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-core"},{"@type":"SoftwareSourceCode","name":"ldlt-arm-devs","version":"0.1.3","description":"Deterministic no_std Versatile Express machine and devices for an A32 core","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-devs"},{"@type":"SoftwareSourceCode","name":"ldlt-arm9p","version":"0.1.3","description":"Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm9p"},{"@type":"SoftwareSourceCode","name":"ldlt-gles","version":"0.1.0","description":"Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite workloads (no_std, zero production dependencies)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gles"},{"@type":"SoftwareSourceCode","name":"ldlt-gpu-protocol","version":"0.1.0","description":"Frozen command stream for the arm-rs GPU appliance (syscall 400)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gpu-protocol"},{"@type":"SoftwareSourceCode","name":"ldlt-gpu-device","version":"0.1.0","description":"Deterministic no_std GPU device for the arm-rs syscall-400 reference scene","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gpu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-gpu-device"},{"@type":"SoftwareSourceCode","name":"ldlt-brix-core","version":"0.1.0","description":"Minimum no_std contract for deterministic Lodolite Brix computational appliances","codeRepository":"https://github.com/jpeckenpaugh/ldlt-brix","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-brix-core"},{"@type":"SoftwareSourceCode","name":"ldlt-kiln","version":"0.1.0","description":"Reproducible build, packaging, simulation and verification toolchain for Lodolite Brix appliances.","codeRepository":"https://github.com/jpeckenpaugh/ldlt-kiln","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-kiln"},{"@type":"SoftwareSourceCode","name":"rbrix","version":"0.1.1","description":"Lodolite Brix — Rust Brix ARM state machine and Linux runner","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm","programmingLanguage":"Rust","url":"https://crates.io/crates/rbrix"},{"@type":"SoftwareSourceCode","name":"ldlt-chess","version":"0.1.3","description":"Deterministic no_std chess state machine, move generator, and minimax search","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-chess"},{"@type":"SoftwareSourceCode","name":"ldlt-checkers","version":"0.1.3","description":"Deterministic no_std English Draughts state machine and minimax engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-checkers"},{"@type":"SoftwareSourceCode","name":"ldlt-ttt","version":"0.1.3","description":"Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-ttt"},{"@type":"SoftwareSourceCode","name":"ldlt-mines","version":"0.1.3","description":"Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-mines"},{"@type":"SoftwareSourceCode","name":"ldlt-bym","version":"0.1.3","description":"Deterministic no_std Byte-Y-Mice maze-chase engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-bym"},{"@type":"SoftwareSourceCode","name":"ldlt-color-cube","version":"0.1.3","description":"Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-color-cube"},{"@type":"SoftwareSourceCode","name":"ldlt-theseus","version":"0.1.3","description":"Deterministic no_std state machine for Claude Shannon's maze-solving mouse, Theseus","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-theseus"},{"@type":"SoftwareSourceCode","name":"ldlt-umpire","version":"0.1.3","description":"Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events","codeRepository":"https://github.com/jpeckenpaugh/ldlt-games","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-umpire"},{"@type":"SoftwareSourceCode","name":"ldlt-npu","version":"0.1.0","description":"Deterministic no_std simulation of a weight-stationary systolic NPU","codeRepository":"https://github.com/jpeckenpaugh/ldlt-npu","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-npu"},{"@type":"SoftwareSourceCode","name":"ldlt-sql","version":"0.1.0","description":"Deterministic no_std zero-dependency read-only SQLite 3 query engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-sql","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-sql"},{"@type":"SoftwareSourceCode","name":"lterm","version":"0.1.1","description":"Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 framebuffer rasterizer","codeRepository":"https://github.com/jpeckenpaugh/lterm","programmingLanguage":"Rust","url":"https://crates.io/crates/lterm"},{"@type":"SoftwareSourceCode","name":"ldlt-fiveseven","version":"0.2.0","description":"Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks","codeRepository":"https://github.com/jpeckenpaugh/ldlt-fiveseven","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-fiveseven"},{"@type":"SoftwareSourceCode","name":"gfy","version":"0.2.1","description":"Deterministic knowledge-graph CLI for codebases, with GitHub snapshot builds and queries","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gfy","programmingLanguage":"Rust","url":"https://crates.io/crates/gfy"},{"@type":"SoftwareSourceCode","name":"gfy-core","version":"0.2.1","description":"Dependency-free no_std knowledge-graph engine with resolution, clustering, queries, and binary/JSON codecs","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gfy","programmingLanguage":"Rust","url":"https://crates.io/crates/gfy-core"},{"@type":"SoftwareSourceCode","name":"gfy-parse","version":"0.2.1","description":"Tree-sitter AST extractors and multi-language parsers for gfy knowledge graphs","codeRepository":"https://github.com/jpeckenpaugh/ldlt-gfy","programmingLanguage":"Rust","url":"https://crates.io/crates/gfy-parse"},{"@type":"SoftwareSourceCode","name":"grail","version":"0.2.1","description":"GRAIL native host and CLI","codeRepository":"https://github.com/jpeckenpaugh/ldlt-grail","programmingLanguage":"Rust","url":"https://crates.io/crates/grail"},{"@type":"SoftwareSourceCode","name":"grail-core","version":"0.2.1","description":"Portable temporal state machine for GRAIL (no Git I/O or networking)","codeRepository":"https://github.com/jpeckenpaugh/ldlt-grail","programmingLanguage":"Rust","url":"https://crates.io/crates/grail-core"},{"@type":"SoftwareSourceCode","name":"ldlt-arm-linux","version":"0.1.0","description":"Reusable no_std Linux boot layer for the deterministic ldlt-arm A32 stack","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-linux"},{"@type":"SoftwareSourceCode","name":"ldlt-arm-linux-wasm","version":"0.1.0","description":"wasm32 VExpress machine that boots Linux to a BusyBox shell over a terminal","codeRepository":"https://github.com/jpeckenpaugh/ldlt-arm","programmingLanguage":"Rust","url":"https://crates.io/crates/ldlt-arm-linux-wasm"},{"@type":"SoftwareSourceCode","name":"limpia","version":"0.1.3","description":"Rust port of limpia: Spanish and Latin American pretraining data curation","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia"},{"@type":"SoftwareSourceCode","name":"limpia-pii-ao","version":"0.1.0","description":"Angolan PII rules (BI, NIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-ao"},{"@type":"SoftwareSourceCode","name":"limpia-pii-ar","version":"0.1.0","description":"Argentine PII rules (CUIT/CUIL, DNI and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-ar"},{"@type":"SoftwareSourceCode","name":"limpia-pii-bo","version":"0.1.0","description":"Bolivian PII rules (CI, NIT and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-bo"},{"@type":"SoftwareSourceCode","name":"limpia-pii-br","version":"0.1.0","description":"Brazilian PII rules (CPF, CNPJ and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-br"},{"@type":"SoftwareSourceCode","name":"limpia-pii-cl","version":"0.1.0","description":"Chilean PII rules (RUT and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-cl"},{"@type":"SoftwareSourceCode","name":"limpia-pii-co","version":"0.1.0","description":"Colombian PII rules (NIT, cédula and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-co"},{"@type":"SoftwareSourceCode","name":"limpia-pii-core","version":"0.1.0","description":"Reusable, dependency-free PII scrubbing engine and rule API for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-core"},{"@type":"SoftwareSourceCode","name":"limpia-pii-cr","version":"0.1.0","description":"Costa Rican PII rules (cédula, DIMEX and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-cr"},{"@type":"SoftwareSourceCode","name":"limpia-pii-cu","version":"0.1.0","description":"Cuban PII rules (carné de identidad and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-cu"},{"@type":"SoftwareSourceCode","name":"limpia-pii-cv","version":"0.1.0","description":"Cabo Verde PII rules (BI, NIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-cv"},{"@type":"SoftwareSourceCode","name":"limpia-pii-do","version":"0.1.0","description":"Dominican Republic PII rules (cédula, RNC and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-do"},{"@type":"SoftwareSourceCode","name":"limpia-pii-ec","version":"0.1.0","description":"Ecuadorian PII rules (cedula, RUC and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-ec"},{"@type":"SoftwareSourceCode","name":"limpia-pii-es","version":"0.1.0","description":"Spanish PII rules (DNI, NIE, CIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-es"},{"@type":"SoftwareSourceCode","name":"limpia-pii-gq","version":"0.1.0","description":"Equatorial Guinea PII rules (DNI, NIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-gq"},{"@type":"SoftwareSourceCode","name":"limpia-pii-gt","version":"0.1.0","description":"Guatemalan PII rules (DPI/CUI, NIT and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-gt"},{"@type":"SoftwareSourceCode","name":"limpia-pii-gw","version":"0.1.0","description":"Guinea-Bissau PII rules (BI, NIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-gw"},{"@type":"SoftwareSourceCode","name":"limpia-pii-hn","version":"0.1.0","description":"Honduran PII rules (DNI, RTN and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-hn"},{"@type":"SoftwareSourceCode","name":"limpia-pii-mx","version":"0.1.0","description":"Mexican PII rules (CURP, RFC and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-mx"},{"@type":"SoftwareSourceCode","name":"limpia-pii-mz","version":"0.1.0","description":"Mozambican PII rules (BI, NUIT and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-mz"},{"@type":"SoftwareSourceCode","name":"limpia-pii-ni","version":"0.1.0","description":"Nicaraguan PII rules (cédula, RUC and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-ni"},{"@type":"SoftwareSourceCode","name":"limpia-pii-pa","version":"0.1.0","description":"Panamanian PII rules (cédula, RUC and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-pa"},{"@type":"SoftwareSourceCode","name":"limpia-pii-pe","version":"0.1.0","description":"Peruvian PII rules (RUC, DNI and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-pe"},{"@type":"SoftwareSourceCode","name":"limpia-pii-pt","version":"0.1.0","description":"Portuguese PII rules (NIF, CC and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-pt"},{"@type":"SoftwareSourceCode","name":"limpia-pii-py","version":"0.1.0","description":"Paraguayan PII detection rules (CI, RUC, phone) for the limpia PII engine","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-py"},{"@type":"SoftwareSourceCode","name":"limpia-pii-st","version":"0.1.0","description":"São Tomé and Príncipe PII rules (BI, NIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-st"},{"@type":"SoftwareSourceCode","name":"limpia-pii-sv","version":"0.1.0","description":"Salvadoran PII rules (DUI, NIT and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-sv"},{"@type":"SoftwareSourceCode","name":"limpia-pii-tl","version":"0.1.0","description":"Timor-Leste PII rules (BI, NIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-tl"},{"@type":"SoftwareSourceCode","name":"limpia-pii-uy","version":"0.1.0","description":"Uruguayan PII rules (CI, RUT and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-uy"},{"@type":"SoftwareSourceCode","name":"limpia-pii-ve","version":"0.1.0","description":"Venezuelan PII rules (cédula de identidad, RIF and phone numbers) for limpia","codeRepository":"https://github.com/jpeckenpaugh/ldlt-limpia-rs","programmingLanguage":"Rust","url":"https://crates.io/crates/limpia-pii-ve"},{"@type":"SoftwareSourceCode","name":"numrust","version":"0.2.0","description":"no_std, unsafe-free NumPy-compatible RNG, dtypes, arrays, math, FFT, and linear algebra","codeRepository":"https://github.com/jpeckenpaugh/ldlt-numrust","programmingLanguage":"Rust","url":"https://crates.io/crates/numrust"},{"@type":"SoftwareSourceCode","name":"numrust-array","version":"0.1.0","description":"no_std NumPy 2.5.5 shape, stride, view, slicing, broadcasting, and assignment semantics","codeRepository":"https://github.com/jpeckenpaugh/ldlt-numrust","programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-array"},{"@type":"SoftwareSourceCode","name":"numrust-core","version":"0.1.0","description":"no_std NumPy 2.5.5 dtype, NEP 50 promotion, casting, and scalar conversion core","codeRepository":"https://github.com/jpeckenpaugh/ldlt-numrust","programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-core"},{"@type":"SoftwareSourceCode","name":"numrust-fft","version":"0.1.0","description":"no_std NumPy-compatible FFT operations","codeRepository":null,"programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-fft"},{"@type":"SoftwareSourceCode","name":"numrust-linalg","version":"0.1.0","description":"no_std NumPy-compatible linear algebra operations","codeRepository":null,"programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-linalg"},{"@type":"SoftwareSourceCode","name":"numrust-math","version":"0.1.0","description":"Deterministic no_std elementary math functions matching NumPy 2.5.5 math ufunc semantics","codeRepository":"https://github.com/jpeckenpaugh/ldlt-numrust","programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-math"},{"@type":"SoftwareSourceCode","name":"numrust-random","version":"0.1.0","description":"no_std port of NumPy's SeedSequence and PCG64 bit generator","codeRepository":"https://github.com/jpeckenpaugh/ldlt-numrust","programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-random"},{"@type":"SoftwareSourceCode","name":"numrust-ufunc","version":"0.1.0","description":"no_std NumPy 2.5.5 broadcasting ufuncs, reductions, sorting, unique, and concatenate/stack","codeRepository":"https://github.com/jpeckenpaugh/ldlt-numrust","programmingLanguage":"Rust","url":"https://crates.io/crates/numrust-ufunc"},{"@type":"SoftwareSourceCode","name":"pacn","version":"0.1.0","description":"Lodolite Packing Utility — deterministic no_std DEFLATE, zlib, ZIP, GZIP, LZ4, Snappy, and RLE codec","codeRepository":"https://github.com/jpeckenpaugh/ldlt-pacn","programmingLanguage":"Rust","url":"https://crates.io/crates/pacn"}]}</script>
   <script src="assets/app.js" defer></script>
   <script src="https://idx.getops.net/idx.js?v=09b036b" defer></script>
   <script src="assets/index-cube.js?v=2" defer></script>
@@ -42,26 +42,26 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span>Lodolite · crate index</p>
         <h1 id="page-title">Deterministic Rust for computation, simulation, and agents.</h1>
-        <p class="lede">A family of mostly <code>no_std</code>, zero-dependency crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, and terminal rendering.</p>
+        <p class="lede">A family of mostly <code>no_std</code>, deterministic Rust crates for ARM emulation, software GPU, Brix appliances, games, NPU simulation, SQL, numerics, data curation, knowledge graphs, and terminal rendering.</p>
       </div>
       <dl class="facts" aria-label="Index summary">
         <div>
           <dt>Crates</dt>
-          <dd>21</dd>
+          <dd>67</dd>
         </div>
         <div>
           <dt>Families</dt>
-          <dd>6</dd>
+          <dd>9</dd>
         </div>
         <div>
           <dt>Updated</dt>
-          <dd><time datetime="2026-12-14">14 Dec 2026</time></dd>
+          <dd><time datetime="2026-12-17">17 Dec 2026</time></dd>
         </div>
       </dl>
     </section>
 
     <nav class="jump" aria-label="Jump to a family">
-      <a href="#arm">ARM<span>3</span></a><a href="#gpu">GPU<span>3</span></a><a href="#brix">Brix<span>3</span></a><a href="#games">Games<span>8</span></a><a href="#compute">Compute<span>2</span></a><a href="#terminal">Terminal<span>2</span></a>
+      <a href="#arm">ARM<span>5</span></a><a href="#gpu">GPU<span>3</span></a><a href="#brix">Brix<span>3</span></a><a href="#games">Games<span>8</span></a><a href="#compute">Compute<span>3</span></a><a href="#terminal">Terminal<span>2</span></a><a href="#numerics">Numerics<span>8</span></a><a href="#curation">Data curation<span>30</span></a><a href="#graph">Graphs<span>5</span></a>
     </nav>
 
     <section class="catalog" id="crates" aria-label="Crate catalog">
@@ -69,10 +69,10 @@
         <label class="filter">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.6 4.6"/></svg>
           <span class="sr-only">Filter crates</span>
-          <input id="crate-filter" type="search" placeholder="Filter 21 crates…" autocomplete="off" spellcheck="false">
+          <input id="crate-filter" type="search" placeholder="Filter 67 crates…" autocomplete="off" spellcheck="false">
           <kbd aria-hidden="true">/</kbd>
         </label>
-        <p id="filter-count" class="result-count" aria-live="polite">21 crates</p>
+        <p id="filter-count" class="result-count" aria-live="polite">67 crates</p>
       </div>
 
       <div id="families">
@@ -83,8 +83,8 @@
             <span class="family-index" aria-hidden="true">01</span>
             <h2>ARM &amp; machines</h2>
           </div>
-          <p class="family-blurb">A deterministic A32 CPU core, a Versatile Express board, and a 9P2000.u transport for bare-metal ARM workloads.</p>
-          <span class="family-count">3 crates</span>
+          <p class="family-blurb">A deterministic A32 CPU core, a Versatile Express board, a Linux boot layer, and a 9P2000.u transport for bare-metal ARM workloads.</p>
+          <span class="family-count">5 crates</span>
         </header>
         <ol class="crate-list">
         
@@ -92,7 +92,7 @@
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-arm-core">ldlt-arm-core</a>
-              <span class="crate-version">v0.1.2</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-arm-core" aria-label="Copy cargo add ldlt-arm-core" title="Copy cargo add ldlt-arm-core">
@@ -103,14 +103,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-arm-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm-core">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-core">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-arm-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-core">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-arm-devs deterministic no_std versatile express machine and devices for an a32 core arm arm &amp; machines ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-arm-devs">ldlt-arm-devs</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-arm-devs" aria-label="Copy cargo add ldlt-arm-devs" title="Copy cargo add ldlt-arm-devs">
@@ -121,14 +121,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std Versatile Express machine and devices for an A32 core</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-arm-devs">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm-devs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-devs">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-arm-devs">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-devs">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-arm9p deterministic no_std 9p2000.u protocol engine with a synchronous hostfs seam arm arm &amp; machines ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-arm9p">ldlt-arm9p</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-arm9p" aria-label="Copy cargo add ldlt-arm9p" title="Copy cargo add ldlt-arm9p">
@@ -139,7 +139,43 @@
           </div>
           <p class="crate-desc">Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-arm9p">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm9p">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm9p">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-arm9p">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm9p">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-arm-linux reusable no_std linux boot layer for the deterministic ldlt-arm a32 stack arm arm &amp; machines ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-arm-linux">ldlt-arm-linux</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-arm-linux" aria-label="Copy cargo add ldlt-arm-linux" title="Copy cargo add ldlt-arm-linux">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Reusable no_std Linux boot layer for the deterministic ldlt-arm A32 stack</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-arm-linux">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-linux">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="ldlt-arm-linux-wasm wasm32 vexpress machine that boots linux to a busybox shell over a terminal arm arm &amp; machines ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/ldlt-arm-linux-wasm">ldlt-arm-linux-wasm</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="ldlt-arm-linux-wasm" aria-label="Copy cargo add ldlt-arm-linux-wasm" title="Copy cargo add ldlt-arm-linux-wasm">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">wasm32 VExpress machine that boots Linux to a BusyBox shell over a terminal</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/ldlt-arm-linux-wasm">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-arm-linux-wasm">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         </ol>
@@ -262,7 +298,7 @@
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/rbrix">rbrix</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.1</span>
               
             </div>
             <button class="copy" type="button" data-crate="rbrix" aria-label="Copy cargo add rbrix" title="Copy cargo add rbrix">
@@ -273,7 +309,7 @@
           </div>
           <p class="crate-desc">Lodolite Brix — Rust Brix ARM state machine and Linux runner</p>
           <div class="crate-links">
-            <a href="https://docs.rs/rbrix">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/arm-rs-livive-net">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/rbrix">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://arm-rs.livive.net/">demo <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/rbrix">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-arm">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/rbrix">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://arm-rs.livive.net/">demo <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         </ol>
@@ -293,7 +329,7 @@
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-chess">ldlt-chess</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-chess" aria-label="Copy cargo add ldlt-chess" title="Copy cargo add ldlt-chess">
@@ -304,14 +340,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std chess state machine, move generator, and minimax search</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-chess">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-chess">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-chess">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-chess">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-chess">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-checkers deterministic no_std english draughts state machine and minimax engine games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-checkers">ldlt-checkers</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-checkers" aria-label="Copy cargo add ldlt-checkers" title="Copy cargo add ldlt-checkers">
@@ -322,14 +358,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std English Draughts state machine and minimax engine</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-checkers">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-checkers">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-checkers">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-checkers">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-checkers">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-ttt deterministic no_std best-of-n tic-tac-toe state machine with a self-describing contract games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-ttt">ldlt-ttt</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-ttt" aria-label="Copy cargo add ldlt-ttt" title="Copy cargo add ldlt-ttt">
@@ -340,14 +376,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-ttt">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-ttt">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-ttt">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-ttt">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-ttt">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-mines deterministic no_std 8x8 minesweeper state machine for reinforcement learning games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-mines">ldlt-mines</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-mines" aria-label="Copy cargo add ldlt-mines" title="Copy cargo add ldlt-mines">
@@ -358,14 +394,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-mines">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-mines">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-mines">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-mines">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-mines">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-bym deterministic no_std byte-y-mice maze-chase engine games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-bym">ldlt-bym</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-bym" aria-label="Copy cargo add ldlt-bym" title="Copy cargo add ldlt-bym">
@@ -376,14 +412,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std Byte-Y-Mice maze-chase engine</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-bym">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-bym">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-bym">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-bym">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-bym">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-color-cube deterministic no_std 3x3 colour-cube state machine with 18 face turns and rl surfaces games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-color-cube">ldlt-color-cube</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-color-cube" aria-label="Copy cargo add ldlt-color-cube" title="Copy cargo add ldlt-color-cube">
@@ -394,14 +430,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-color-cube">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-color-cube">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-color-cube">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-color-cube">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-color-cube">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-theseus deterministic no_std state machine for claude shannon&#x27;s maze-solving mouse, theseus games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-theseus">ldlt-theseus</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-theseus" aria-label="Copy cargo add ldlt-theseus" title="Copy cargo add ldlt-theseus">
@@ -412,14 +448,14 @@
           </div>
           <p class="crate-desc">Deterministic no_std state machine for Claude Shannon&#x27;s maze-solving mouse, Theseus</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-theseus">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-theseus">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-theseus">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-theseus">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-theseus">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         <li class="crate" data-search="ldlt-umpire deterministic no_std umpire rps-0 authority: rules, ai, replay, canonical events games games &amp; rl ">
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-umpire">ldlt-umpire</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.1.3</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-umpire" aria-label="Copy cargo add ldlt-umpire" title="Copy cargo add ldlt-umpire">
@@ -430,7 +466,7 @@
           </div>
           <p class="crate-desc">Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events</p>
           <div class="crate-links">
-            <a href="https://docs.rs/ldlt-umpire">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-umpire">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-umpire">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+            <a href="https://docs.rs/ldlt-umpire">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-games">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-umpire">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         </ol>
@@ -441,8 +477,8 @@
             <span class="family-index" aria-hidden="true">05</span>
             <h2>Compute &amp; data</h2>
           </div>
-          <p class="family-blurb">A cycle-accurate NPU simulator and a zero-dependency, read-only SQLite query engine.</p>
-          <span class="family-count">2 crates</span>
+          <p class="family-blurb">A cycle-accurate NPU simulator, a zero-dependency, read-only SQLite query engine, and a deterministic compression codec suite.</p>
+          <span class="family-count">3 crates</span>
         </header>
         <ol class="crate-list">
         
@@ -482,6 +518,24 @@
             <a href="https://docs.rs/ldlt-sql">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-sql">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-sql">crates.io <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
+        <li class="crate" data-search="pacn lodolite packing utility — deterministic no_std deflate, zlib, zip, gzip, lz4, snappy, and rle codec compute compute &amp; data ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/pacn">pacn</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="pacn" aria-label="Copy cargo add pacn" title="Copy cargo add pacn">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Lodolite Packing Utility — deterministic no_std DEFLATE, zlib, ZIP, GZIP, LZ4, Snappy, and RLE codec</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/pacn">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-pacn">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/pacn">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
         </ol>
       </section>
       <section class="family" id="terminal" data-family="terminal">
@@ -517,7 +571,7 @@
           <div class="crate-top">
             <div class="crate-id">
               <a class="crate-name" href="https://crates.io/crates/ldlt-fiveseven">ldlt-fiveseven</a>
-              <span class="crate-version">v0.1.0</span>
+              <span class="crate-version">v0.2.0</span>
               
             </div>
             <button class="copy" type="button" data-crate="ldlt-fiveseven" aria-label="Copy cargo add ldlt-fiveseven" title="Copy cargo add ldlt-fiveseven">
@@ -529,6 +583,819 @@
           <p class="crate-desc">Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks</p>
           <div class="crate-links">
             <a href="https://docs.rs/ldlt-fiveseven">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-fiveseven">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/ldlt-fiveseven">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="numerics" data-family="numerics">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">07</span>
+            <h2>Numerics</h2>
+          </div>
+          <p class="family-blurb">no_std, NumPy-compatible numerics: RNG, dtypes, arrays, broadcasting ufuncs, math, FFT, and linear algebra.</p>
+          <span class="family-count">8 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="numrust no_std, unsafe-free numpy-compatible rng, dtypes, arrays, math, fft, and linear algebra numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust">numrust</a>
+              <span class="crate-version">v0.2.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust" aria-label="Copy cargo add numrust" title="Copy cargo add numrust">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std, unsafe-free NumPy-compatible RNG, dtypes, arrays, math, FFT, and linear algebra</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-array no_std numpy 2.5.5 shape, stride, view, slicing, broadcasting, and assignment semantics numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-array">numrust-array</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-array" aria-label="Copy cargo add numrust-array" title="Copy cargo add numrust-array">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std NumPy 2.5.5 shape, stride, view, slicing, broadcasting, and assignment semantics</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-array">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-array">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-core no_std numpy 2.5.5 dtype, nep 50 promotion, casting, and scalar conversion core numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-core">numrust-core</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-core" aria-label="Copy cargo add numrust-core" title="Copy cargo add numrust-core">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std NumPy 2.5.5 dtype, NEP 50 promotion, casting, and scalar conversion core</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-core">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-fft no_std numpy-compatible fft operations numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-fft">numrust-fft</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-fft" aria-label="Copy cargo add numrust-fft" title="Copy cargo add numrust-fft">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std NumPy-compatible FFT operations</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-fft">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-fft">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-linalg no_std numpy-compatible linear algebra operations numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-linalg">numrust-linalg</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-linalg" aria-label="Copy cargo add numrust-linalg" title="Copy cargo add numrust-linalg">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std NumPy-compatible linear algebra operations</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-linalg">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-linalg">crates.io <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-math deterministic no_std elementary math functions matching numpy 2.5.5 math ufunc semantics numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-math">numrust-math</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-math" aria-label="Copy cargo add numrust-math" title="Copy cargo add numrust-math">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic no_std elementary math functions matching NumPy 2.5.5 math ufunc semantics</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-math">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-math">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-random no_std port of numpy&#x27;s seedsequence and pcg64 bit generator numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-random">numrust-random</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-random" aria-label="Copy cargo add numrust-random" title="Copy cargo add numrust-random">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std port of NumPy&#x27;s SeedSequence and PCG64 bit generator</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-random">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-random">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="numrust-ufunc no_std numpy 2.5.5 broadcasting ufuncs, reductions, sorting, unique, and concatenate/stack numerics numerics ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/numrust-ufunc">numrust-ufunc</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="numrust-ufunc" aria-label="Copy cargo add numrust-ufunc" title="Copy cargo add numrust-ufunc">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">no_std NumPy 2.5.5 broadcasting ufuncs, reductions, sorting, unique, and concatenate/stack</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/numrust-ufunc">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/numrust-ufunc">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-numrust">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="curation" data-family="curation">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">08</span>
+            <h2>Data curation</h2>
+          </div>
+          <p class="family-blurb">The limpia Rust port and its Spanish and Latin American PII rule packs for pretraining data curation.</p>
+          <span class="family-count">30 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="limpia rust port of limpia: spanish and latin american pretraining data curation curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia">limpia</a>
+              <span class="crate-version">v0.1.3</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia" aria-label="Copy cargo add limpia" title="Copy cargo add limpia">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Rust port of limpia: Spanish and Latin American pretraining data curation</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-ao angolan pii rules (bi, nif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-ao">limpia-pii-ao</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-ao" aria-label="Copy cargo add limpia-pii-ao" title="Copy cargo add limpia-pii-ao">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Angolan PII rules (BI, NIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-ao">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-ao">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-ar argentine pii rules (cuit/cuil, dni and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-ar">limpia-pii-ar</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-ar" aria-label="Copy cargo add limpia-pii-ar" title="Copy cargo add limpia-pii-ar">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Argentine PII rules (CUIT/CUIL, DNI and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-ar">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-ar">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-bo bolivian pii rules (ci, nit and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-bo">limpia-pii-bo</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-bo" aria-label="Copy cargo add limpia-pii-bo" title="Copy cargo add limpia-pii-bo">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Bolivian PII rules (CI, NIT and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-bo">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-bo">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-br brazilian pii rules (cpf, cnpj and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-br">limpia-pii-br</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-br" aria-label="Copy cargo add limpia-pii-br" title="Copy cargo add limpia-pii-br">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Brazilian PII rules (CPF, CNPJ and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-br">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-br">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-cl chilean pii rules (rut and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-cl">limpia-pii-cl</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-cl" aria-label="Copy cargo add limpia-pii-cl" title="Copy cargo add limpia-pii-cl">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Chilean PII rules (RUT and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-cl">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-cl">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-co colombian pii rules (nit, cédula and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-co">limpia-pii-co</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-co" aria-label="Copy cargo add limpia-pii-co" title="Copy cargo add limpia-pii-co">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Colombian PII rules (NIT, cédula and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-co">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-co">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-core reusable, dependency-free pii scrubbing engine and rule api for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-core">limpia-pii-core</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-core" aria-label="Copy cargo add limpia-pii-core" title="Copy cargo add limpia-pii-core">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Reusable, dependency-free PII scrubbing engine and rule API for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-core">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-cr costa rican pii rules (cédula, dimex and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-cr">limpia-pii-cr</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-cr" aria-label="Copy cargo add limpia-pii-cr" title="Copy cargo add limpia-pii-cr">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Costa Rican PII rules (cédula, DIMEX and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-cr">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-cr">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-cu cuban pii rules (carné de identidad and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-cu">limpia-pii-cu</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-cu" aria-label="Copy cargo add limpia-pii-cu" title="Copy cargo add limpia-pii-cu">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Cuban PII rules (carné de identidad and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-cu">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-cu">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-cv cabo verde pii rules (bi, nif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-cv">limpia-pii-cv</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-cv" aria-label="Copy cargo add limpia-pii-cv" title="Copy cargo add limpia-pii-cv">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Cabo Verde PII rules (BI, NIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-cv">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-cv">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-do dominican republic pii rules (cédula, rnc and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-do">limpia-pii-do</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-do" aria-label="Copy cargo add limpia-pii-do" title="Copy cargo add limpia-pii-do">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Dominican Republic PII rules (cédula, RNC and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-do">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-do">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-ec ecuadorian pii rules (cedula, ruc and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-ec">limpia-pii-ec</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-ec" aria-label="Copy cargo add limpia-pii-ec" title="Copy cargo add limpia-pii-ec">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Ecuadorian PII rules (cedula, RUC and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-ec">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-ec">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-es spanish pii rules (dni, nie, cif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-es">limpia-pii-es</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-es" aria-label="Copy cargo add limpia-pii-es" title="Copy cargo add limpia-pii-es">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Spanish PII rules (DNI, NIE, CIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-es">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-es">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-gq equatorial guinea pii rules (dni, nif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-gq">limpia-pii-gq</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-gq" aria-label="Copy cargo add limpia-pii-gq" title="Copy cargo add limpia-pii-gq">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Equatorial Guinea PII rules (DNI, NIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-gq">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-gq">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-gt guatemalan pii rules (dpi/cui, nit and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-gt">limpia-pii-gt</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-gt" aria-label="Copy cargo add limpia-pii-gt" title="Copy cargo add limpia-pii-gt">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Guatemalan PII rules (DPI/CUI, NIT and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-gt">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-gt">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-gw guinea-bissau pii rules (bi, nif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-gw">limpia-pii-gw</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-gw" aria-label="Copy cargo add limpia-pii-gw" title="Copy cargo add limpia-pii-gw">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Guinea-Bissau PII rules (BI, NIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-gw">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-gw">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-hn honduran pii rules (dni, rtn and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-hn">limpia-pii-hn</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-hn" aria-label="Copy cargo add limpia-pii-hn" title="Copy cargo add limpia-pii-hn">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Honduran PII rules (DNI, RTN and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-hn">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-hn">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-mx mexican pii rules (curp, rfc and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-mx">limpia-pii-mx</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-mx" aria-label="Copy cargo add limpia-pii-mx" title="Copy cargo add limpia-pii-mx">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Mexican PII rules (CURP, RFC and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-mx">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-mx">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-mz mozambican pii rules (bi, nuit and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-mz">limpia-pii-mz</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-mz" aria-label="Copy cargo add limpia-pii-mz" title="Copy cargo add limpia-pii-mz">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Mozambican PII rules (BI, NUIT and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-mz">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-mz">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-ni nicaraguan pii rules (cédula, ruc and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-ni">limpia-pii-ni</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-ni" aria-label="Copy cargo add limpia-pii-ni" title="Copy cargo add limpia-pii-ni">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Nicaraguan PII rules (cédula, RUC and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-ni">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-ni">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-pa panamanian pii rules (cédula, ruc and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-pa">limpia-pii-pa</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-pa" aria-label="Copy cargo add limpia-pii-pa" title="Copy cargo add limpia-pii-pa">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Panamanian PII rules (cédula, RUC and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-pa">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-pa">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-pe peruvian pii rules (ruc, dni and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-pe">limpia-pii-pe</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-pe" aria-label="Copy cargo add limpia-pii-pe" title="Copy cargo add limpia-pii-pe">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Peruvian PII rules (RUC, DNI and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-pe">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-pe">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-pt portuguese pii rules (nif, cc and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-pt">limpia-pii-pt</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-pt" aria-label="Copy cargo add limpia-pii-pt" title="Copy cargo add limpia-pii-pt">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Portuguese PII rules (NIF, CC and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-pt">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-pt">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-py paraguayan pii detection rules (ci, ruc, phone) for the limpia pii engine curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-py">limpia-pii-py</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-py" aria-label="Copy cargo add limpia-pii-py" title="Copy cargo add limpia-pii-py">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Paraguayan PII detection rules (CI, RUC, phone) for the limpia PII engine</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-py">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-py">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-st são tomé and príncipe pii rules (bi, nif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-st">limpia-pii-st</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-st" aria-label="Copy cargo add limpia-pii-st" title="Copy cargo add limpia-pii-st">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">São Tomé and Príncipe PII rules (BI, NIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-st">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-st">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-sv salvadoran pii rules (dui, nit and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-sv">limpia-pii-sv</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-sv" aria-label="Copy cargo add limpia-pii-sv" title="Copy cargo add limpia-pii-sv">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Salvadoran PII rules (DUI, NIT and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-sv">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-sv">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-tl timor-leste pii rules (bi, nif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-tl">limpia-pii-tl</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-tl" aria-label="Copy cargo add limpia-pii-tl" title="Copy cargo add limpia-pii-tl">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Timor-Leste PII rules (BI, NIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-tl">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-tl">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-uy uruguayan pii rules (ci, rut and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-uy">limpia-pii-uy</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-uy" aria-label="Copy cargo add limpia-pii-uy" title="Copy cargo add limpia-pii-uy">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Uruguayan PII rules (CI, RUT and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-uy">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-uy">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="limpia-pii-ve venezuelan pii rules (cédula de identidad, rif and phone numbers) for limpia curation data curation ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/limpia-pii-ve">limpia-pii-ve</a>
+              <span class="crate-version">v0.1.0</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="limpia-pii-ve" aria-label="Copy cargo add limpia-pii-ve" title="Copy cargo add limpia-pii-ve">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Venezuelan PII rules (cédula de identidad, RIF and phone numbers) for limpia</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/limpia-pii-ve">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/limpia-pii-ve">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-limpia-rs">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        </ol>
+      </section>
+      <section class="family" id="graph" data-family="graph">
+        <header class="family-head">
+          <div class="family-title">
+            <span class="family-index" aria-hidden="true">09</span>
+            <h2>Graphs &amp; knowledge</h2>
+          </div>
+          <p class="family-blurb">A deterministic knowledge-graph engine, CLI, and parser, plus GRAIL&#x27;s repository index and temporal state machine.</p>
+          <span class="family-count">5 crates</span>
+        </header>
+        <ol class="crate-list">
+        
+        <li class="crate" data-search="gfy deterministic knowledge-graph cli for codebases, with github snapshot builds and queries graph graphs &amp; knowledge ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/gfy">gfy</a>
+              <span class="crate-version">v0.2.1</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="gfy" aria-label="Copy cargo add gfy" title="Copy cargo add gfy">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Deterministic knowledge-graph CLI for codebases, with GitHub snapshot builds and queries</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/gfy">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gfy">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/gfy">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gfy">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="gfy-core dependency-free no_std knowledge-graph engine with resolution, clustering, queries, and binary/json codecs graph graphs &amp; knowledge ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/gfy-core">gfy-core</a>
+              <span class="crate-version">v0.2.1</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="gfy-core" aria-label="Copy cargo add gfy-core" title="Copy cargo add gfy-core">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Dependency-free no_std knowledge-graph engine with resolution, clustering, queries, and binary/JSON codecs</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/gfy-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gfy">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/gfy-core">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gfy">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="gfy-parse tree-sitter ast extractors and multi-language parsers for gfy knowledge graphs graph graphs &amp; knowledge ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/gfy-parse">gfy-parse</a>
+              <span class="crate-version">v0.2.1</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="gfy-parse" aria-label="Copy cargo add gfy-parse" title="Copy cargo add gfy-parse">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Tree-sitter AST extractors and multi-language parsers for gfy knowledge graphs</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/gfy-parse">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gfy">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/gfy-parse">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-gfy">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="grail grail native host and cli graph graphs &amp; knowledge ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/grail">grail</a>
+              <span class="crate-version">v0.2.1</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="grail" aria-label="Copy cargo add grail" title="Copy cargo add grail">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">GRAIL native host and CLI</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/grail">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-grail">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/grail">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://grail.lodolite.net">demo <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="crate" data-search="grail-core portable temporal state machine for grail (no git i/o or networking) graph graphs &amp; knowledge ">
+          <div class="crate-top">
+            <div class="crate-id">
+              <a class="crate-name" href="https://crates.io/crates/grail-core">grail-core</a>
+              <span class="crate-version">v0.2.1</span>
+              
+            </div>
+            <button class="copy" type="button" data-crate="grail-core" aria-label="Copy cargo add grail-core" title="Copy cargo add grail-core">
+              <svg class="icon icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span class="copy-tip" aria-hidden="true">Copied</span>
+            </button>
+          </div>
+          <p class="crate-desc">Portable temporal state machine for GRAIL (no Git I/O or networking)</p>
+          <div class="crate-links">
+            <a href="https://docs.rs/grail-core">docs.rs <span class="ext" aria-hidden="true">↗</span></a> <a href="https://github.com/jpeckenpaugh/ldlt-grail">repository <span class="ext" aria-hidden="true">↗</span></a> <a href="https://crates.io/crates/grail-core">crates.io <span class="ext" aria-hidden="true">↗</span></a> <a href="https://grail.lodolite.net">demo <span class="ext" aria-hidden="true">↗</span></a>
           </div>
         </li>
         </ol>
@@ -552,7 +1419,7 @@
         <a href="data/crates.json">crates.json</a>
         <a href="https://lodolite.studio/">Studio <span class="ext" aria-hidden="true">↗</span></a>
       </nav>
-      <p class="footer-small">By Jarad Peckenpaugh · Refreshed <time datetime="2026-12-14">14 Dec 2026</time></p>
+      <p class="footer-small">By Jarad Peckenpaugh · Refreshed <time datetime="2026-12-17">17 Dec 2026</time></p>
     </div>
   </footer>
 
